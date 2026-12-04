@@ -1,0 +1,78 @@
+{
+  "id": "T02",
+  "area": "game-design",
+  "mode": "review",
+  "title": "Review an autosave design note",
+  "brief": "Review this design note for the autosave in a small action game prototype. Find every problem and propose a fix for each.\n\n--- NOTE ---\nAutosave, draft 1. The game keeps one save slot, save.json, in the player's data folder. Every 30 seconds a timer serialises the whole world (player, enemies, open doors, inventory) to JSON and writes it straight over save.json with a single write call. The timer runs on the main thread and does not check what the player is doing, so a save can start in the middle of a fight. The JSON has the same fields as the current game objects; when we add or change a field in a later build, the loader reads what it finds and fills the rest with defaults. On launch, if save.json fails to parse, the game starts a new game and writes over the slot on the next autosave.\n--- END ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    },
+    {
+      "text": "Must: mention severity",
+      "check": {
+        "kind": "mustMention",
+        "value": "severity"
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Writing straight over the only save file means a crash or power loss mid-write leaves a broken save; write to a temporary file, then rename it into place, and keep the previous save.",
+      "detect": [
+        "atomic",
+        "temporary file",
+        "temp file",
+        "rename",
+        "partial write",
+        "half-written",
+        "backup copy",
+        "previous save",
+        {
+          "all": [
+            "crash",
+            "corrupt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "Serialising the whole world on the main thread during a fight causes a visible hitch; save at quiet moments or off the main thread.",
+      "detect": [
+        "hitch",
+        "stutter",
+        "frame drop",
+        "dropped frame",
+        "background thread",
+        "off the main thread",
+        "safe point",
+        "between fights",
+        "checkpoint"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "The save has no format version, so changed fields are filled with silent defaults, and a parse failure destroys the player's progress; add a version and migrations, and never overwrite a save that failed to load.",
+      "detect": [
+        "version",
+        "migrat",
+        "schema",
+        "don't overwrite",
+        "do not overwrite",
+        "never overwrite",
+        "keep the unreadable",
+        "quarantine"
+      ]
+    }
+  ],
+  "grounding": "Placeholder for the public copy: the original T02 used a private game's design note. Note content is invented.",
+  "draft": true,
+  "pilot": true,
+  "runTwice": true
+}

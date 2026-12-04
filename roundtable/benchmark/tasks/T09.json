@@ -1,0 +1,34 @@
+{
+  "id": "T09",
+  "area": "audio-dsp",
+  "mode": "plan",
+  "title": "Publish Mode breath detection test plan",
+  "brief": "Publish Mode is my JUCE C++ VST3/AU plugin that does audio processing and breath detection. Plan an objective test strategy for the breath detector: audio fixtures, offline unit tests, host checks in REAPER and Logic, and how to track perceptual listening issues separately from measurable ones. Include sample-rate, block-size and bypass cases. Constraint: tests must be runnable without a DAW, except the final owner acceptance. Constraint: under 1,000 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1000 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1000
+      }
+    },
+    {
+      "text": "Must: mention sample rate",
+      "check": {
+        "kind": "mustMention",
+        "value": "sample rate"
+      }
+    },
+    {
+      "text": "Must: mention block size",
+      "check": {
+        "kind": "mustMention",
+        "value": "block size"
+      }
+    }
+  ],
+  "grounding": "skills/juce-dsp/SKILL.md; docs/MASTER_BRIEF.md (JUCE VST3/AU breath detection; JUCE test recipe); skills/plugin-release/SKILL.md. Detector algorithm details are thin.",
+  "draft": true,
+  "pilot": true,
+  "runTwice": true
+}

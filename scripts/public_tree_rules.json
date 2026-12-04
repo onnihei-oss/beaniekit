@@ -1,0 +1,19 @@
+{
+ "about": "Tracked rules for scripts/public_tree.py. No private words here: those stay in the git-ignored local-config/public-scrub.json. To release a held path after the owner's yes, delete its line.",
+ "exclude": {
+  ".health/WORKTREES.md": "local housekeeping log of worktrees, branch names and disk sizes",
+  "docs/milestones/M4_REFRESH_REPORT.md": "publishing prep notes; quotes what the scrub found",
+  "docs/milestones/PRIVACY_REVIEW.md": "the owner's privacy review; lists private names for a yes or no",
+  "scripts/public_tree_files/": "stand-ins that build copies over their targets"
+ },
+ "drop_sections": [
+  {
+   "file": "docs/DECISIONS_AND_OPEN_QUESTIONS.md",
+   "heading": "## Close-out of v0.14.0",
+   "note": "_This entry is left out of the public copy: it records the owner's private backup server and local housekeeping._"
+  }
+ ],
+ "substitute": {
+  "roundtable/benchmark/tasks/T02.json": "scripts/public_tree_files/roundtable/benchmark/tasks/T02.json"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "T03",
+  "area": "game-design",
+  "mode": "brainstorm",
+  "title": "Private project: ways to make a mood a mechanic",
+  "brief": "Brainstorm 10 distinct ideas for how a private project, my Godot adventure prototype, could make its central mood a core mechanic rather than just a mood. Group them by cost to prototype (an afternoon, a week, a month). For each, name what a player would feel and one way to test it with a stranger in ten minutes. Constraint: no idea may need new art assets for the first prototype.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1200 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1200
+      }
+    },
+    {
+      "text": "Don't: require new art assets (do not propose idea needing a new art pipeline)",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "new art assets required"
+      }
+    },
+    {
+      "text": "Must: mention ten minutes",
+      "check": {
+        "kind": "mustMention",
+        "value": "ten minutes"
+      }
+    }
+  ],
+  "grounding": "thin — owner please replace",
+  "draft": true,
+  "pilot": false,
+  "runTwice": true
+}

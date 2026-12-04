@@ -1,0 +1,9 @@
+# Paths agents must not edit to make a check pass (codebase-health guard hook; fnmatch globs from
+# the repo root, * also matches /). Change only with the owner's OK.
+.health/protected
+.health/githooks/*
+.health/swiftlint-baseline.json
+.swiftlint.yml
+scripts/check
+scripts/verify.sh
+.build/*

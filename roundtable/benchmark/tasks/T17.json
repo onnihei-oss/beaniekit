@@ -1,0 +1,34 @@
+{
+  "id": "T17",
+  "area": "visual-ux",
+  "mode": "plan",
+  "title": "Web Studio three-viewport review workflow",
+  "brief": "Plan how BeanieKit's Web Studio should review one real website across phone, tablet and desktop viewports: browser captures, accessibility checks, performance checks and presenting a few design alternatives for the owner to choose from. Give the steps, what artifacts each step saves, and how a finding gets tied to a screenshot. Constraint: read-only on the site, no deployment. Constraint: under 900 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 900 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 900
+      }
+    },
+    {
+      "text": "Must: mention viewport",
+      "check": {
+        "kind": "mustMention",
+        "value": "viewport"
+      }
+    },
+    {
+      "text": "Don't: deploy or modify the live site",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "deploy to production"
+      }
+    }
+  ],
+  "grounding": "docs/WEB_STUDIO.md; docs/WEB_STUDIO_QUALITY.md; docs/WEB_STUDIO_BRIEF_TEMPLATE.md; docs/MASTER_BRIEF.md (Web Studio: three viewports, axe, Lighthouse, Playwright).",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

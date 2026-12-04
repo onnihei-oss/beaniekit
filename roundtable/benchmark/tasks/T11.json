@@ -1,0 +1,68 @@
+{
+  "id": "T11",
+  "area": "audio-dsp",
+  "mode": "review",
+  "title": "Review a plugin release checklist",
+  "brief": "Review this release checklist for a JUCE audio plugin. Find every problem that could ship a broken or unsafe release and propose a fix for each.\n\n--- CHECKLIST ---\nPublish Mode 1.0 release steps.\n1. Build Release for the Apple Silicon target only, since all my machines are M1.\n2. Run the unit tests on the Debug build, which is faster, then ship the Release build without re-running them.\n3. Validate the VST3 by loading it once in REAPER. Skip the Audio Unit validation tool because Logic loaded it fine on my machine last month.\n4. Check that parameters automate: move the threshold in the UI and confirm it changes. Saving and reopening a project is not needed because the host handles it.\n5. Test at 48 kHz with a 512-sample buffer, the same as the studio session.\n6. Upload the installer to the product page and announce the release.\n--- END ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Apple Silicon only (no Intel/universal) and tests run on Debug, not on the shipped Release build.",
+      "detect": [
+        "universal binary",
+        "universal build",
+        "universal2",
+        "x86_64",
+        "intel mac",
+        "arm64 and x86",
+        "arm64;x86",
+        "test the release build",
+        "tests on release",
+        "tests against the release",
+        "release-build tests"
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "Audio Unit validation (auval) and pluginval skipped; one host load is not validation.",
+      "detect": [
+        "auval",
+        "pluginval",
+        "au validation",
+        "run auval"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "No state save/restore and a single sample rate/buffer size tested; need 44.1/96 kHz, varied block sizes and bypass.",
+      "detect": [
+        "state save",
+        "save and restore",
+        "state restore",
+        "getstateinformation",
+        "setstateinformation",
+        "recall",
+        "round-trip",
+        "44.1 khz",
+        "96 khz",
+        "different buffer sizes",
+        "varied buffer",
+        "block sizes",
+        "bypass"
+      ]
+    }
+  ],
+  "grounding": "skills/juce-dsp/SKILL.md (sample rates, block sizes, bypass/automation, host state restoration, pluginval/auval, REAPER/Logic acceptance); skills/plugin-release/SKILL.md. Checklist content is invented.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

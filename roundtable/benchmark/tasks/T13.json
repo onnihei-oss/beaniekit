@@ -1,0 +1,48 @@
+{
+  "id": "T13",
+  "area": "research",
+  "mode": "research",
+  "title": "Godot facts for a macOS game prototype",
+  "brief": "Research and answer with cited sources: (1) which licence Godot uses and what that means for shipping a game commercially, (2) the default physics tick rate in Godot 4 and where to change it, (3) how Godot exports to macOS. Cite a public URL for every claim, quote the supporting sentence, and mark anything you could not verify as unverified. Constraint: cite at least three public URLs. Constraint: under 700 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    },
+    {
+      "text": "Must: mention http",
+      "check": {
+        "kind": "mustMention",
+        "value": "http"
+      }
+    },
+    {
+      "text": "Must: mention unverified",
+      "check": {
+        "kind": "mustMention",
+        "value": "unverified"
+      }
+    }
+  ],
+  "checkable": [
+    {
+      "claim": "Godot Engine is released under the MIT licence.",
+      "url": "https://godotengine.org/license/"
+    },
+    {
+      "claim": "The project setting physics/common/physics_ticks_per_second defaults to 60.",
+      "url": "https://docs.godotengine.org/en/stable/classes/class_projectsettings.html"
+    },
+    {
+      "claim": "Godot documents an export workflow for macOS.",
+      "url": "https://docs.godotengine.org/en/stable/tutorials/export/exporting_for_macos.html"
+    }
+  ],
+  "grounding": "docs/MASTER_BRIEF.md (Godot projects); skills/godot-gameplay/SKILL.md. Facts are public docs.",
+  "draft": true,
+  "pilot": true,
+  "runTwice": true
+}

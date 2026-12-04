@@ -1,0 +1,17 @@
+{
+  "repeat": true,
+  "reference": "balanced",
+  "arms": [
+    {"id": "solo", "kind": "solo", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "self-refine", "kind": "selfRefine", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "best-of-3", "kind": "bestOf3", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "three-lenses", "kind": "threeLenses", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "duo", "kind": "duo",
+     "a": {"provider": "claude", "model": "claude-opus-5-5"},
+     "b": {"provider": "codex", "model": "gpt-6.2-sol"},
+     "editor": {"provider": "claude", "model": "claude-sonnet-5-5"}},
+    {"id": "balanced", "kind": "table", "preset": "balanced"},
+    {"id": "fuse", "kind": "fuse", "of": "balanced"},
+    {"id": "deep", "kind": "deep"}
+  ]
+}

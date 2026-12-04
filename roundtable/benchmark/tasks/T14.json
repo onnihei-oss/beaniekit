@@ -1,0 +1,48 @@
+{
+  "id": "T14",
+  "area": "research",
+  "mode": "research",
+  "title": "JUCE and plugin format facts",
+  "brief": "Research and answer with cited sources: (1) JUCE's licensing options, (2) which methods an AudioProcessor must implement to process audio, and what the processBlock arguments are, (3) what the VST3 format is and who maintains it. Cite a public URL per claim, quote the supporting sentence, and flag anything unverified. Constraint: cite at least three public URLs. Constraint: under 700 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    },
+    {
+      "text": "Must: mention http",
+      "check": {
+        "kind": "mustMention",
+        "value": "http"
+      }
+    },
+    {
+      "text": "Must: mention processBlock",
+      "check": {
+        "kind": "mustMention",
+        "value": "processBlock"
+      }
+    }
+  ],
+  "checkable": [
+    {
+      "claim": "AudioProcessor::processBlock receives an AudioBuffer and a MidiBuffer.",
+      "url": "https://docs.juce.com/master/classAudioProcessor.html"
+    },
+    {
+      "claim": "JUCE is available under open-source and commercial licence options.",
+      "url": "https://juce.com/get-juce/"
+    },
+    {
+      "claim": "The VST3 SDK and developer portal are published by Steinberg.",
+      "url": "https://steinbergmedia.github.io/vst3_dev_portal/"
+    }
+  ],
+  "grounding": "skills/juce-dsp/SKILL.md; docs/MASTER_BRIEF.md (JUCE VST3/AU). Facts are public docs.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

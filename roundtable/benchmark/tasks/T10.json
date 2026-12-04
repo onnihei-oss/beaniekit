@@ -1,0 +1,73 @@
+{
+  "id": "T10",
+  "area": "audio-dsp",
+  "mode": "review",
+  "title": "Review a breath-gate DSP design note",
+  "brief": "Review this design note for a breath-detection gate in an audio plugin. Find every technical problem and say how to fix each.\n\n--- NOTE ---\nBreath gate, draft 1. The plugin is tuned at 44.1 kHz and uses a fixed 1,024-sample analysis window. At 44.1 kHz that window is about 11.6 ms; we will assume it is the same duration at all sample rates so that the attack and release times (hard-coded as 512 and 4,096 samples) behave identically in every project.\nLookahead. The detector needs 20 ms of lookahead. We delay the audio by 256 samples, which at 44.1 kHz gives the required 20 ms, and report a latency of 256 samples to the host.\nThreading. The envelope follower resizes its history std::vector whenever the host changes the block size, directly inside processBlock, and logs each detection to a file for debugging.\nParameters. The threshold is stored as a plain float written by the UI thread and read in processBlock.\n--- END NOTE ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Sample-rate assumption: 1,024 samples is 11.6 ms only at 44.1 kHz (about 5.3 ms at 192 kHz); times must be derived in ms from the actual sample rate.",
+      "detect": [
+        "5.3 ms",
+        "192 khz",
+        "derive the window",
+        "window in milliseconds",
+        "scale with the sample rate",
+        "depends on the sample rate",
+        "preparetoplay",
+        "samples to ms",
+        "convert milliseconds"
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "Latency arithmetic is wrong: 256 samples at 44.1 kHz is about 5.8 ms, not 20 ms (20 ms is about 882 samples).",
+      "detect": [
+        "5.8 ms",
+        "5.8ms",
+        "882 samples",
+        "about 882",
+        "882-sample"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "Real-time violations: allocation (vector resize) and file I/O inside processBlock, and non-atomic parameter sharing.",
+      "detect": [
+        "heap allocation",
+        "memory allocation",
+        "pre-allocate",
+        "preallocate",
+        "lock-free",
+        "lock free",
+        "std::atomic",
+        "atomic<float>",
+        "wait-free",
+        "real-time safe",
+        "real-time safety",
+        "off the audio thread",
+        "fifo",
+        {
+          "all": [
+            "allocat",
+            "processblock"
+          ]
+        }
+      ]
+    }
+  ],
+  "grounding": "skills/juce-dsp/SKILL.md (sample rates, real-time constraints, no allocation/blocking I/O in the audio thread). Note content is invented.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "status": "research_catalog_only_no_installation",
+  "items": [
+    {
+      "name": "Claude frontend-design", "kind": "claude-plugin", "priority": "first",
+      "source": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design",
+      "purpose": "Distinctive design direction, visual identity, typography and frontend craft", "installed": false
+    },
+    {
+      "name": "Codex build-web-apps", "kind": "codex-plugin", "priority": "first",
+      "source": "https://github.com/openai/plugins/tree/main/plugins/build-web-apps",
+      "purpose": "Frontend app building, design to code, visual QA, browser testing", "installed": false
+    },
+    {
+      "name": "Vercel web-design-guidelines", "kind": "shared-skill", "priority": "first",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/web-design-guidelines",
+      "purpose": "Independent UI, UX and accessibility review", "installed": false
+    },
+    {
+      "name": "Playwright", "kind": "mcp-or-cli", "priority": "first",
+      "source": "https://github.com/microsoft/playwright-mcp", "purpose": "Real browser interactions, screenshots, cross-browser checks", "installed": false
+    },
+    {
+      "name": "Chrome DevTools MCP", "kind": "mcp", "priority": "second",
+      "source": "https://github.com/ChromeDevTools/chrome-devtools-mcp", "purpose": "Performance traces, network and JavaScript diagnostics", "installed": false
+    },
+    {
+      "name": "Lighthouse CI", "kind": "test-cli", "priority": "second",
+      "source": "https://github.com/GoogleChrome/lighthouse-ci", "purpose": "Measured release-quality budgets", "installed": false
+    },
+    {
+      "name": "Axe Playwright", "kind": "test-library", "priority": "second",
+      "source": "https://github.com/dequelabs/axe-core-npm/tree/develop/packages/playwright",
+      "purpose": "Automated accessibility regression checks; complements human review", "installed": false
+    },
+    {
+      "name": "Vercel React Best Practices", "kind": "shared-skill", "priority": "conditional-react-only",
+      "source": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "purpose": "React / Next.js optimization if the project uses React", "installed": false
+    },
+    {
+      "name": "Next DevTools MCP", "kind": "mcp", "priority": "conditional-next16-only",
+      "source": "https://github.com/vercel/next-devtools-mcp", "purpose": "Live Next.js 16+ development introspection", "installed": false
+    }
+  ]
+}

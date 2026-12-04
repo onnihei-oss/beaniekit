@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "modes": {
+    "quick": [
+      "product-ideator",
+      "technical-builder",
+      "buyer-skeptic"
+    ],
+    "deep": [
+      "product-ideator",
+      "technical-builder",
+      "buyer-skeptic",
+      "market-evidence-auditor",
+      "indie-producer"
+    ]
+  },
+  "agents": [
+    {
+      "id": "product-ideator",
+      "title": "Independent Product Strategist",
+      "provider": "claude",
+      "focus": "Suggest small but differentiated digital products with a realistic paid demand and distribution path."
+    },
+    {
+      "id": "technical-builder",
+      "title": "Technical Product Builder",
+      "provider": "codex",
+      "focus": "Constrain MVP scope, infrastructure, licensing, support, maintainability and launch experiments."
+    },
+    {
+      "id": "buyer-skeptic",
+      "title": "Skeptical Customer",
+      "provider": "claude",
+      "focus": "Explain why real buyers would not purchase, find missing value and propose more compelling alternatives."
+    },
+    {
+      "id": "market-evidence-auditor",
+      "title": "Market Evidence Auditor",
+      "provider": "codex",
+      "focus": "Separate genuine verified demand/pricing/competition from estimates; propose research, validation and distribution tests."
+    },
+    {
+      "id": "indie-producer",
+      "title": "Solo Creator Producer",
+      "provider": "claude",
+      "focus": "Prioritize limited free time, smallest saleable version, realistic marketing burden, revenue uncertainty and risk."
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "financial-critic",
+      "title": "Commercial Risk Reviewer",
+      "provider": "codex",
+      "angle": "Audit weak unit economics, ongoing costs, competition, false passivity and unsupported demand assumptions."
+    },
+    {
+      "id": "creative-critic",
+      "title": "Differentiation Critic",
+      "provider": "claude",
+      "angle": "Find generic, saturated concepts and non-obvious customer value."
+    }
+  ],
+  "synthesizer": {
+    "provider": "codex"
+  }
+}

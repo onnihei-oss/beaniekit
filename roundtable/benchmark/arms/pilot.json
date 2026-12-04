@@ -1,0 +1,10 @@
+{
+  "repeat": false,
+  "reference": "balanced",
+  "arms": [
+    {"id": "solo", "kind": "solo", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "self-refine", "kind": "selfRefine", "model": {"provider": "codex", "model": "gpt-6.2-astra"}},
+    {"id": "balanced", "kind": "table", "preset": "balanced"},
+    {"id": "fuse", "kind": "fuse", "of": "balanced"}
+  ]
+}

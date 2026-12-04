@@ -1,0 +1,34 @@
+{
+  "id": "T07",
+  "area": "architecture",
+  "mode": "plan",
+  "title": "Safe test harness for Guardian-style policy engine",
+  "brief": "Plan a test harness for BeanieKit's Storage Guardian policy engine that proves it cannot delete anything without approval. It must run only against temporary test roots, check restores and checksums, include failure injection (disk full, interrupted copy), and be runnable in under five minutes on a laptop. Give the test categories, fixtures, the invariants to assert, and the order to build them. Constraint: no test may touch a real user folder. Constraint: under 1,000 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1000 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1000
+      }
+    },
+    {
+      "text": "Must: mention temporary",
+      "check": {
+        "kind": "mustMention",
+        "value": "temporary"
+      }
+    },
+    {
+      "text": "Must: mention checksum",
+      "check": {
+        "kind": "mustMention",
+        "value": "checksum"
+      }
+    }
+  ],
+  "grounding": "docs/STORAGE_SAFETY.md; AGENTS.md rule 4 (no destructive ops without approval, temp roots, restores, checksums, grace windows, failure testing); docs/GUARDIAN_COMPLETION_PLAN.md.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

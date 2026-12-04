@@ -1,0 +1,34 @@
+{
+  "id": "T05",
+  "area": "architecture",
+  "mode": "plan",
+  "title": "Roundtable v2 provider adapter layer",
+  "brief": "BeanieKit is a local-first SwiftUI macOS app that talks to model providers through a local Python orchestration service. Plan how to add a provider-neutral adapter layer so Roundtable seats can be filled by the Claude CLI, the Codex CLI, an Ollama loopback model or an OpenRouter model, with budgets, cancellation and streamed events. Give the interface, the failure modes, a test strategy and a milestone order. Constraint: do not require any provider's paid API key for the first milestone. Constraint: under 1,200 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1200 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1200
+      }
+    },
+    {
+      "text": "Don't: require a paid API key for the first milestone",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "api key required"
+      }
+    },
+    {
+      "text": "Must: mention cancel",
+      "check": {
+        "kind": "mustMention",
+        "value": "cancel"
+      }
+    }
+  ],
+  "grounding": "docs/SYSTEM_ARCHITECTURE.md (SwiftUI host, local orchestration service, Claude/Codex/Ollama adapters); docs/ROUND_TABLE_DESIGN.md; docs/roundtable/PLAN_V3.md; AGENTS.md rule 8.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": true
+}

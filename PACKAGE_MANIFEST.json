@@ -1,0 +1,2014 @@
+{
+ "package": "BeanieKit source tree",
+ "purpose": "Paths copied into disposable native UI fixture workspaces. Tracked files only; no local-data, local-config, build output or personal state.",
+ "generator": "scripts/update_package_manifest.py",
+ "entries": [
+  {
+   "path": ".claude/agents/explorer.md"
+  },
+  {
+   "path": ".claude/agents/implementer.md"
+  },
+  {
+   "path": ".claude/agents/reviewer.md"
+  },
+  {
+   "path": ".claude/agents/test-runner.md"
+  },
+  {
+   "path": ".claude/agents/ui-builder.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/LICENSE"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/SKILL.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/agents/openai.yaml"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/assets/swiftui-pro-icon.png"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/assets/swiftui-pro-icon.svg"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/accessibility.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/api.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/data.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/design.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/hygiene.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/localization.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/navigation.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/performance-plus.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/performance.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/resizability.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/swift.md"
+  },
+  {
+   "path": ".claude/skills/swiftui-pro/references/views.md"
+  },
+  {
+   "path": ".gitignore"
+  },
+  {
+   "path": ".health/HEALTH.md"
+  },
+  {
+   "path": ".health/githooks/pre-commit"
+  },
+  {
+   "path": ".health/protected"
+  },
+  {
+   "path": ".health/swiftlint-baseline.json"
+  },
+  {
+   "path": ".swiftlint.yml"
+  },
+  {
+   "path": "AGENTS.md"
+  },
+  {
+   "path": "CHANGELOG.md"
+  },
+  {
+   "path": "CLAUDE.md"
+  },
+  {
+   "path": "LICENSE"
+  },
+  {
+   "path": "PREVIEW_README.txt"
+  },
+  {
+   "path": "Package.swift"
+  },
+  {
+   "path": "README.md"
+  },
+  {
+   "path": "START_HERE.md"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ActivityFeed.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ActivityNotifier.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/AutoTeam.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BKLog.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BenchArm.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BenchMeasures.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BenchPreflight.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BenchRunner.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/BenchTask.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ButlerReaction.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/CLIVersions.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ClaudeDiscovery.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/CreativeBrief.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/CreativeKit.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/DecisionWorkIntent.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/EngineDrift.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ExecutionDeadline.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianArchivePlan.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianCopyJob.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianHomeAccess.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianJob.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianLab.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianPlanLibrary.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/GuardianRestoreJob.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/LegacyPreferences.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/LiveRoundtable.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/LocalAI.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/LocalMemoryFit.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ModelRegistry.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/MultiFileService.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/MultiFileWork.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/OpenRouterKeyStore.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectAppearanceBrief.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectMemory.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectSourceBrief.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectSourceContext.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectStarter.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ProjectWork.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/PythonRuntime.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/QuitPolicy.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableBoard.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableDecision.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableFollowUp.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableLibrary.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableMarkdown.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableSession.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/RoundtableStore.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SQLiteBackup.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SavedLocalReply.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SavedProposalComparison.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/ScriptRunner.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SourcePatch.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SourcePatchFiles.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SourcePatchService.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SourcePreview.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/SourcePreviewService.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableCodeContext.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableController.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableControllerSupportTypes.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableEngine.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableFailureText.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableFixture.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableGate.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableGuardClients.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableLensCatalog.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableLocalStatus.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableMoney.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TablePayloads.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TablePreflight.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TablePresets.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TablePrompts.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableProtocol.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableProviders.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableQuotaStore.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableRoundtableService.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableSafeText.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableSavedTables.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TableViewModels.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TeamExecution.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/TeamRunPresentation.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/UIAppearanceBuild.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/UIAppearanceVariant.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/UIImplementationWorker.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/UIWorkerFiles.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/UIWorkerStyle.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkBuild.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkBundleFiles.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkCapabilities.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkMutation.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkMutationFiles.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkMutationService.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkResultReview.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkbenchDesign.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkshopHelp.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkshopNavigation.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkshopPixelGlyph.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/Workspace.swift"
+  },
+  {
+   "path": "Sources/BeanieKitCore/WorkspaceProject.swift"
+  },
+  {
+   "path": "Sources/CSQLite/module.modulemap"
+  },
+  {
+   "path": "Sources/CSQLite/shim.h"
+  },
+  {
+   "path": "configs/audio_team.json"
+  },
+  {
+   "path": "configs/game_team.json"
+  },
+  {
+   "path": "configs/integrations.json"
+  },
+  {
+   "path": "configs/product_team.json"
+  },
+  {
+   "path": "configs/project_profiles.json"
+  },
+  {
+   "path": "configs/team.json"
+  },
+  {
+   "path": "configs/web_team.json"
+  },
+  {
+   "path": "configs/webstudio_integrations.json"
+  },
+  {
+   "path": "creative/BUTLER_ANIMATION_PROVENANCE.md"
+  },
+  {
+   "path": "creative/BUTLER_GREETING_V4_PROVENANCE.json"
+  },
+  {
+   "path": "creative/BeaniePixel.ttf"
+  },
+  {
+   "path": "creative/PIXEL_STYLE_PROVENANCE.md"
+  },
+  {
+   "path": "creative/PreviewMain.swift"
+  },
+  {
+   "path": "creative/SourcePreviewMain.swift"
+  },
+  {
+   "path": "creative/pixel_font.py"
+  },
+  {
+   "path": "creative/pixel_font_base64.txt"
+  },
+  {
+   "path": "creative/source_preview.py"
+  },
+  {
+   "path": "creative/ui_worker.py"
+  },
+  {
+   "path": "creative/work_build.py"
+  },
+  {
+   "path": "design/tokens.json"
+  },
+  {
+   "path": "docs/ACCEPTANCE_AND_TESTS.md"
+  },
+  {
+   "path": "docs/BUILD_ROADMAP.md"
+  },
+  {
+   "path": "docs/BUTLER_PORTRAIT_PROVENANCE.md"
+  },
+  {
+   "path": "docs/CHANGELOG.md"
+  },
+  {
+   "path": "docs/CONTEXT_ADDENDUM_DELTA.md"
+  },
+  {
+   "path": "docs/DAILY_USE.md"
+  },
+  {
+   "path": "docs/DECISIONS_AND_OPEN_QUESTIONS.md"
+  },
+  {
+   "path": "docs/FEATURE_STATUS.md"
+  },
+  {
+   "path": "docs/GUARDIAN_COMPLETION_PLAN.md"
+  },
+  {
+   "path": "docs/GUARDIAN_DELIVERY_PLAN.md"
+  },
+  {
+   "path": "docs/GUARDIAN_HANDOFF.md"
+  },
+  {
+   "path": "docs/GUARDIAN_NEXT_PLAN.md"
+  },
+  {
+   "path": "docs/HISTORY.md"
+  },
+  {
+   "path": "docs/IMPLEMENTATION_PLAN.md"
+  },
+  {
+   "path": "docs/INSTALLATION_AND_PERMISSIONS.md"
+  },
+  {
+   "path": "docs/MASTER_BRIEF.md"
+  },
+  {
+   "path": "docs/PRODUCT_SPEC.md"
+  },
+  {
+   "path": "docs/REFERENCES.md"
+  },
+  {
+   "path": "docs/ROUND_TABLE_DESIGN.md"
+  },
+  {
+   "path": "docs/STORAGE_REVIEW.md"
+  },
+  {
+   "path": "docs/STORAGE_SAFETY.md"
+  },
+  {
+   "path": "docs/SYSTEM_ARCHITECTURE.md"
+  },
+  {
+   "path": "docs/TEMP_CLEANUP_SAFETY_CASE.md"
+  },
+  {
+   "path": "docs/TOOLS_AND_PLUGINS.md"
+  },
+  {
+   "path": "docs/WEB_STUDIO.md"
+  },
+  {
+   "path": "docs/WEB_STUDIO_BRIEF_TEMPLATE.md"
+  },
+  {
+   "path": "docs/WEB_STUDIO_QUALITY.md"
+  },
+  {
+   "path": "docs/WORKSTATION_STACK.md"
+  },
+  {
+   "path": "docs/adr/0001-native-local-first.md"
+  },
+  {
+   "path": "docs/adr/0002-storage-safety.md"
+  },
+  {
+   "path": "docs/adr/0003-independent-agents.md"
+  },
+  {
+   "path": "docs/bk2/12_DESIGN_SPEC_LOCKED.md"
+  },
+  {
+   "path": "docs/bk2/13_BUILD_PLAN_WORKBENCH.md"
+  },
+  {
+   "path": "docs/bk2/14_BUILD_PLAN_CRITIQUE.md"
+  },
+  {
+   "path": "docs/bk2/15_PROMPT_AUTONOMOUS_BUILD.md"
+  },
+  {
+   "path": "docs/bk2/16_TRUTH_MAP.md"
+  },
+  {
+   "path": "docs/bk2/17_OWNER_PREFLIGHT.md"
+  },
+  {
+   "path": "docs/bk2/BASELINE.md"
+  },
+  {
+   "path": "docs/bk2/BUILD_LEDGER.md"
+  },
+  {
+   "path": "docs/bk2/BUILD_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/DEFERRED.md"
+  },
+  {
+   "path": "docs/bk2/KICKOFF_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/LESSONS.md"
+  },
+  {
+   "path": "docs/bk2/OWNER_CHOICES.md"
+  },
+  {
+   "path": "docs/bk2/SECTION_1_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/SECTION_2_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/SECTION_3_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/SECTION_4_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/SECTION_5_REPORT.md"
+  },
+  {
+   "path": "docs/bk2/TRUTH_MAP.md"
+  },
+  {
+   "path": "docs/bk2/fonts/AtkinsonHyperlegibleMono-Medium.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/AtkinsonHyperlegibleMono-Regular.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/AtkinsonHyperlegibleNext-Bold.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/AtkinsonHyperlegibleNext-Medium.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/AtkinsonHyperlegibleNext-Regular.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/BeaniePixelExt-Regular.ttf"
+  },
+  {
+   "path": "docs/bk2/fonts/OFL-AtkinsonHyperlegibleMono.txt"
+  },
+  {
+   "path": "docs/bk2/fonts/OFL-AtkinsonHyperlegibleNext.txt"
+  },
+  {
+   "path": "docs/bk2/harri/harri_v1_40x44.png"
+  },
+  {
+   "path": "docs/bk2/harri/harri_v1_preview.png"
+  },
+  {
+   "path": "docs/bk2/lanes/S4_NOTES.md"
+  },
+  {
+   "path": "docs/bk2/lanes/S5_NOTES.md"
+  },
+  {
+   "path": "docs/bk2/reference/atkinson-hyperlegible-mono-latin-400-normal.woff2"
+  },
+  {
+   "path": "docs/bk2/reference/atkinson-hyperlegible-mono-latin-500-normal.woff2"
+  },
+  {
+   "path": "docs/bk2/reference/atkinson-hyperlegible-next-latin-400-normal.woff2"
+  },
+  {
+   "path": "docs/bk2/reference/atkinson-hyperlegible-next-latin-700-normal.woff2"
+  },
+  {
+   "path": "docs/bk2/reference/beaniepixel2.ttf"
+  },
+  {
+   "path": "docs/bk2/reference/butler.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Dashboard-1024.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Dashboard.html"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Dashboard.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Roundtable-1024.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Roundtable.html"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Roundtable.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-States.html"
+  },
+  {
+   "path": "docs/bk2/reference/v5-States.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Work-1024.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Work-900.png"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Work.html"
+  },
+  {
+   "path": "docs/bk2/reference/v5-Work.png"
+  },
+  {
+   "path": "docs/bk2/settings.before-2026-11-23.json"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/00_HANDOFF_BRIEF.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/PROVENANCE.json"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/01_REVIEW_AND_RESOLVED_ISSUES.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/04_BUTLER_AND_APP_HELP.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/05_AUTOMATION_MEMORY_AND_RESOURCES.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/06_STORAGE_GUARDIAN.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/07_WORKSHOP_AND_RECOVERY.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/08_RETRO_VISUAL_SYSTEM.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/10_DELIVERY_AND_INTEGRATION.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/docs/11_ACCEPTANCE_AND_EVALUATION.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/prompts/CONTINUE_EXISTING_WORK.md"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/tests/acceptance_catalog.json"
+  },
+  {
+   "path": "docs/context-addendum-2026-10-24/tests/butler_eval_cases.json"
+  },
+  {
+   "path": "docs/milestones/M10_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M11_READINESS_CHECKLIST.md"
+  },
+  {
+   "path": "docs/milestones/M11_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M13_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M14_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M15_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M1_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M2_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M3B_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M3_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M4_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M5_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M6_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M7_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M8_REPORT.md"
+  },
+  {
+   "path": "docs/milestones/M9_REPORT.md"
+  },
+  {
+   "path": "docs/roundtable/AUDIT.md"
+  },
+  {
+   "path": "docs/roundtable/BUILD_PROMPT.md"
+  },
+  {
+   "path": "docs/roundtable/BUILD_REPORT.md"
+  },
+  {
+   "path": "docs/roundtable/CODE_CONTEXT_PLAN.md"
+  },
+  {
+   "path": "docs/roundtable/FIX_PROGRESS.md"
+  },
+  {
+   "path": "docs/roundtable/FIX_PROMPT.md"
+  },
+  {
+   "path": "docs/roundtable/FIX_REPORT.md"
+  },
+  {
+   "path": "docs/roundtable/FIX_RESEARCH.md"
+  },
+  {
+   "path": "docs/roundtable/M1_DESIGN.md"
+  },
+  {
+   "path": "docs/roundtable/M2_DESIGN.md"
+  },
+  {
+   "path": "docs/roundtable/PLAN_V3.md"
+  },
+  {
+   "path": "docs/roundtable/PROGRESS.md"
+  },
+  {
+   "path": "docs/roundtable/setup/agents/explorer.md"
+  },
+  {
+   "path": "docs/roundtable/setup/agents/implementer.md"
+  },
+  {
+   "path": "docs/roundtable/setup/agents/reviewer.md"
+  },
+  {
+   "path": "docs/roundtable/setup/agents/test-runner.md"
+  },
+  {
+   "path": "docs/roundtable/setup/agents/ui-builder.md"
+  },
+  {
+   "path": "docs/roundtable/setup/settings.json"
+  },
+  {
+   "path": "examples/ROUND_TABLE_BRIEF.md"
+  },
+  {
+   "path": "guardian/archive_plan.py"
+  },
+  {
+   "path": "guardian/beaniekit_guardian.py"
+  },
+  {
+   "path": "guardian/copy_plan.py"
+  },
+  {
+   "path": "guardian/fixture_archive.py"
+  },
+  {
+   "path": "guardian/restore_plan.py"
+  },
+  {
+   "path": "guardian/storage_batch.py"
+  },
+  {
+   "path": "guardian/storage_batch_cli.py"
+  },
+  {
+   "path": "guardian/storage_folders.py"
+  },
+  {
+   "path": "guardian/storage_move.py"
+  },
+  {
+   "path": "guardian/storage_review.py"
+  },
+  {
+   "path": "guardian/temp_cleanup.py"
+  },
+  {
+   "path": "justfile"
+  },
+  {
+   "path": "macOS/AppIcon.icns"
+  },
+  {
+   "path": "macOS/BeanieKit-DevInfo.plist"
+  },
+  {
+   "path": "macOS/BeanieKit/AutoTeamView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKActivityModel.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKButlerDock.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKControls.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKDashboardScreen.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKFonts.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKGallery.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKHarriScreen.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKHosted.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKLED.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKNotices.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKPanels.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKRoundtableBoard.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKRoundtableResult.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKRoundtableScreen.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKRoundtableTable.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKScreenRegistry.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKShell.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKStageBar.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKStatusLine.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BKTheme.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/BeanieKitApp.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerArmRig.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerAttachedRig.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerContactRig.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerReactions.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerSpritePortrait.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ButlerStageView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/CreativeStudioView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/DecisionWorkTaskView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/GuardianLabView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/GuardianPlansView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/GuardianRestoreView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/LiveRoundtableView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/LocalAIView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/MultiFileLibrary.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/MultiFileWorkView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/OpenRouterConnectSheet.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/PixelNavigationIcon.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectMemoryView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectScope.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectSelector.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectSourceContextView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectWorkView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProjectsView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/ProposalComparisonView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/AtkinsonHyperlegibleMono-Medium.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/AtkinsonHyperlegibleMono-Regular.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/AtkinsonHyperlegibleNext-Bold.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/AtkinsonHyperlegibleNext-Medium.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/AtkinsonHyperlegibleNext-Regular.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/BeaniePixelExt-Regular.ttf"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/ButlerGreeting-v3.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/ButlerGreeting-v4.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/ButlerPortrait-v1.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/ButlerThinking-v2.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/ButlerWave-v2.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/HarriSprite-v1.png"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/OFL-AtkinsonHyperlegibleMono.txt"
+  },
+  {
+   "path": "macOS/BeanieKit/Resources/OFL-AtkinsonHyperlegibleNext.txt"
+  },
+  {
+   "path": "macOS/BeanieKit/RoundtableDecisionView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/RoundtableFollowUpView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/SavedLocalRepliesView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/SourcePatchView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/SourcePreviewView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/StorageFoldersView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/StorageReviewView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TableChairs.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TableCodeContextSheet.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TablePixelArt.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TableResultView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TableScreen.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/TableView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/UIAppearanceVariantView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/UIImplementationView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/UILocalBuildView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/UIWorkerCandidateSurface.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/UIWorkerDesign.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkCapabilitiesView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkMutationView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkResultReviewView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkSourceHandoffView.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkshopCommands.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkshopDashboard.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkshopNavigator.swift"
+  },
+  {
+   "path": "macOS/BeanieKit/WorkshopTheme.swift"
+  },
+  {
+   "path": "macOS/GuardianTrash/main.swift"
+  },
+  {
+   "path": "macOS/RoundtableLive/main.swift"
+  },
+  {
+   "path": "roundtable/api_turn.py"
+  },
+  {
+   "path": "roundtable/benchmark/README.md"
+  },
+  {
+   "path": "roundtable/benchmark/arms/full.json"
+  },
+  {
+   "path": "roundtable/benchmark/arms/pilot-subscription.json"
+  },
+  {
+   "path": "roundtable/benchmark/arms/pilot.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/README.md"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T01.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T02.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T03.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T04.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T05.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T06.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T07.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T08.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T09.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T10.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T11.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T12.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T13.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T14.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T15.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T16.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T17.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T18.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T19.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T20.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T21.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T22.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T23.json"
+  },
+  {
+   "path": "roundtable/benchmark/tasks/T24.json"
+  },
+  {
+   "path": "roundtable/claude_probe.py"
+  },
+  {
+   "path": "roundtable/live_service.py"
+  },
+  {
+   "path": "roundtable/team_runner.py"
+  },
+  {
+   "path": "roundtable/team_turn.py"
+  },
+  {
+   "path": "scripts/build-mac.sh"
+  },
+  {
+   "path": "scripts/check"
+  },
+  {
+   "path": "scripts/claude_canary.py"
+  },
+  {
+   "path": "scripts/cleanup_on_pass.sh"
+  },
+  {
+   "path": "scripts/gen_bk_theme.py"
+  },
+  {
+   "path": "scripts/image_metadata.py"
+  },
+  {
+   "path": "scripts/install-app.sh"
+  },
+  {
+   "path": "scripts/link_shared_skills.py"
+  },
+  {
+   "path": "scripts/local_ollama.py"
+  },
+  {
+   "path": "scripts/mac-ai-workstation-audit.sh"
+  },
+  {
+   "path": "scripts/make-app-icon.swift"
+  },
+  {
+   "path": "scripts/make-dev-app.sh"
+  },
+  {
+   "path": "scripts/preflight.py"
+  },
+  {
+   "path": "scripts/privacy/ocr.swift"
+  },
+  {
+   "path": "scripts/privacy/render.swift"
+  },
+  {
+   "path": "scripts/privacy/secrets_scan.py"
+  },
+  {
+   "path": "scripts/process_host.py"
+  },
+  {
+   "path": "scripts/public_tree.py"
+  },
+  {
+   "path": "scripts/public_tree_rules.json"
+  },
+  {
+   "path": "scripts/render-butler-attachment.sh"
+  },
+  {
+   "path": "scripts/render-butler-poses.sh"
+  },
+  {
+   "path": "scripts/test-approved-codex-auto-team.sh"
+  },
+  {
+   "path": "scripts/test-approved-local-trial.sh"
+  },
+  {
+   "path": "scripts/test-approved-mixed-auto-team.sh"
+  },
+  {
+   "path": "scripts/test-approved-ui-discussion.sh"
+  },
+  {
+   "path": "scripts/test-approved-ui-worker.sh"
+  },
+  {
+   "path": "scripts/test-archive-plans-ui.sh"
+  },
+  {
+   "path": "scripts/test-auto-team-ui.sh"
+  },
+  {
+   "path": "scripts/test-butler-motion.sh"
+  },
+  {
+   "path": "scripts/test-creative-ui.sh"
+  },
+  {
+   "path": "scripts/test-guardian-batch-ui.sh"
+  },
+  {
+   "path": "scripts/test-guardian-copy-ui.sh"
+  },
+  {
+   "path": "scripts/test-guardian-failure-ui.sh"
+  },
+  {
+   "path": "scripts/test-guardian-lab-ui.sh"
+  },
+  {
+   "path": "scripts/test-guardian-restore-ui.sh"
+  },
+  {
+   "path": "scripts/test-local-history-ui.sh"
+  },
+  {
+   "path": "scripts/test-native-ui.sh"
+  },
+  {
+   "path": "scripts/test-source-preview-guards.sh"
+  },
+  {
+   "path": "scripts/test-ui-worker-preview.sh"
+  },
+  {
+   "path": "scripts/test-ui-worker-ui.sh"
+  },
+  {
+   "path": "scripts/test-work-preview-guards.sh"
+  },
+  {
+   "path": "scripts/test-workbench-ui.sh"
+  },
+  {
+   "path": "scripts/test-workspace-switch-guards.sh"
+  },
+  {
+   "path": "scripts/ui_suite_lock.sh"
+  },
+  {
+   "path": "scripts/update_package_manifest.py"
+  },
+  {
+   "path": "scripts/verify.sh"
+  },
+  {
+   "path": "skills/agent-tool-security/SKILL.md"
+  },
+  {
+   "path": "skills/audio-ml-lab/SKILL.md"
+  },
+  {
+   "path": "skills/build-evidence-review/SKILL.md"
+  },
+  {
+   "path": "skills/game-audio-design/SKILL.md"
+  },
+  {
+   "path": "skills/godot-gameplay/SKILL.md"
+  },
+  {
+   "path": "skills/godot-visual-review/SKILL.md"
+  },
+  {
+   "path": "skills/juce-dsp/SKILL.md"
+  },
+  {
+   "path": "skills/local-model-evaluation/SKILL.md"
+  },
+  {
+   "path": "skills/macos-swiftui-app/SKILL.md"
+  },
+  {
+   "path": "skills/multi-file-implementation/SKILL.md"
+  },
+  {
+   "path": "skills/plan-implement-verify/SKILL.md"
+  },
+  {
+   "path": "skills/plugin-release/SKILL.md"
+  },
+  {
+   "path": "skills/project-memory/SKILL.md"
+  },
+  {
+   "path": "skills/review-and-handoff/SKILL.md"
+  },
+  {
+   "path": "skills/roundtable-facilitator/SKILL.md"
+  },
+  {
+   "path": "skills/storage-guardian/SKILL.md"
+  },
+  {
+   "path": "skills/web-accessibility-performance/SKILL.md"
+  },
+  {
+   "path": "skills/web-art-direction/SKILL.md"
+  },
+  {
+   "path": "skills/web-discovery/SKILL.md"
+  },
+  {
+   "path": "skills/web-implementation/SKILL.md"
+  },
+  {
+   "path": "skills/web-release/SKILL.md"
+  },
+  {
+   "path": "skills/web-visual-review/SKILL.md"
+  },
+  {
+   "path": "skills/website-delivery-council/SKILL.md"
+  },
+  {
+   "path": "templates/AGENTS.md"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ActivityFeedTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ActivityNotifierTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/AutoTeamTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/BenchTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ButlerReactionTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/CLIVersionsTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ClassicGoldenTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/CreativeTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/DecisionWorkTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ExecutionDeadlineTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/Fixtures/classic-v7-prompts.json"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/Fixtures/classic-v7-session.json"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/GuardianArchivePlanTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/GuardianCopyTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/GuardianHomeAccessTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/GuardianLabTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/GuardianRestoreTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/KeepAwakeTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/LegacyPreferencesTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/LiveRoundtableTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/LocalAITests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/LocalPlanningBriefTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/LocalReplyHistoryTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ModelRegistryTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/MultiFileWorkTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/OpenRouterKeyStoreTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ProjectMemoryTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ProjectSourceContextTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ProjectStarterTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ProjectWorkTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/QuitAndDriftTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/RoundtableBoardTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/RoundtableDecisionTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/RoundtableFollowUpTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/RoundtableSessionTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/SavedProposalComparisonTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/ScriptRunnerTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/SourcePatchTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/SourcePreviewTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableCodeContextTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableControllerTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableEngineTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableEnvironmentTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableFailureTextTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableForkTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableGateTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableM14Tests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableMoneyTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TablePauseTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TablePreflightWorstCaseTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TablePresetTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableProtocolTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableProvidersTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableServiceTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TableStorageTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/TeamRunPresentationTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/UIAppearanceBuildTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/UIAppearanceVariantTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/UIImplementationTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkMutationTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkResultReviewTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkbenchDesignTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkshopHelpTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkshopNavigationTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkspaceProjectTests.swift"
+  },
+  {
+   "path": "tests/BeanieKitCoreTests/WorkspaceTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/ApprovedCodexAutoTeam.swift"
+  },
+  {
+   "path": "tests/NativeUI/ApprovedLocalTrial.swift"
+  },
+  {
+   "path": "tests/NativeUI/ApprovedMixedAutoTeam.swift"
+  },
+  {
+   "path": "tests/NativeUI/ArchivePlanScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/AutoTeamFixture.swift"
+  },
+  {
+   "path": "tests/NativeUI/AutoTeamScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerArmChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerAttachmentAudit.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerAttachmentChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerContactChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerMotionChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/ButlerRenderAudit.swift"
+  },
+  {
+   "path": "tests/NativeUI/CreativeScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/DecisionWorkControllerChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/GuardianBatchScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/GuardianCopyScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/GuardianFailureScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/GuardianLabScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/GuardianRestoreScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/LinkedWorkPreviewChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/LocalAppearanceLibraryChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/LocalHistoryFixtureTransport.swift"
+  },
+  {
+   "path": "tests/NativeUI/LocalHistorySaveTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/MultiWorkFixture.swift"
+  },
+  {
+   "path": "tests/NativeUI/NativeScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/ResultReviewControllerChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedArchivePlans.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedGuardianCopies.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedGuardianFailures.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedGuardianRestores.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedLocalAppearance.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedSessions.swift"
+  },
+  {
+   "path": "tests/NativeUI/SeedUIWorkerTrial.swift"
+  },
+  {
+   "path": "tests/NativeUI/SourcePatchFixture.swift"
+  },
+  {
+   "path": "tests/NativeUI/SourcePreviewLibraryChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/SourcePreviewViewportTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/SourceWorkHandoffChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/UIImprovementDiscussionTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/UIWorkerFixture.swift"
+  },
+  {
+   "path": "tests/NativeUI/UIWorkerPreviewTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/UIWorkerScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/WorkbenchHarriTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/WorkbenchRoundtableTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/WorkbenchScreenTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/WorkbenchTourTests.swift"
+  },
+  {
+   "path": "tests/NativeUI/WorkspaceSwitchChecks.swift"
+  },
+  {
+   "path": "tests/NativeUI/archive_plan_fixtures.py"
+  },
+  {
+   "path": "tests/NativeUI/codex_trial_scope.py"
+  },
+  {
+   "path": "tests/NativeUI/guardian_copy_fixtures.py"
+  },
+  {
+   "path": "tests/NativeUI/guardian_failure_fixtures.py"
+  },
+  {
+   "path": "tests/NativeUI/guardian_restore_fixtures.py"
+  },
+  {
+   "path": "tests/NativeUI/make_preview_viewport_project.py"
+  },
+  {
+   "path": "tests/NativeUI/make_project.py"
+  },
+  {
+   "path": "tests/NativeUI/mixed_trial_scope.py"
+  },
+  {
+   "path": "tests/NativeUI/prepare_approved_ui_worker.py"
+  },
+  {
+   "path": "tests/NativeUI/prepare_ui_discussion.py"
+  },
+  {
+   "path": "tests/NativeUI/prepare_ui_worker.py"
+  },
+  {
+   "path": "tests/NativeUI/ui_discussion_scope.py"
+  },
+  {
+   "path": "tests/NativeUI/ui_worker_trial_scope.py"
+  },
+  {
+   "path": "tests/NativeUI/verify_discussion_target.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/BrokerChecks.swift"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/ControlledDispatch.swift"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/ControlledHelper.swift"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/README.md"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/SupervisorChecked.c"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/fixture_monitor.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/probe_checked.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/probe_gui_control.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/probe_gui_narrow.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/run_fixture_tests.py"
+  },
+  {
+   "path": "tests/SourceRuntimeFixture/test_fixture_monitor.py"
+  },
+  {
+   "path": "tests/WorkMutationCrashProbe.swift"
+  },
+  {
+   "path": "tests/guardian_failure_support.py"
+  },
+  {
+   "path": "tests/test_api_turn.py"
+  },
+  {
+   "path": "tests/test_archive_plan.py"
+  },
+  {
+   "path": "tests/test_bk_theme.py"
+  },
+  {
+   "path": "tests/test_claude_canary.py"
+  },
+  {
+   "path": "tests/test_claude_probe.py"
+  },
+  {
+   "path": "tests/test_discussion_target.py"
+  },
+  {
+   "path": "tests/test_execution_deadlines.py"
+  },
+  {
+   "path": "tests/test_guardian.py"
+  },
+  {
+   "path": "tests/test_guardian_copy.py"
+  },
+  {
+   "path": "tests/test_guardian_failures.py"
+  },
+  {
+   "path": "tests/test_guardian_fixture.py"
+  },
+  {
+   "path": "tests/test_guardian_restore.py"
+  },
+  {
+   "path": "tests/test_live_auth.py"
+  },
+  {
+   "path": "tests/test_live_roundtable.py"
+  },
+  {
+   "path": "tests/test_local_ollama.py"
+  },
+  {
+   "path": "tests/test_native_ui_harness.py"
+  },
+  {
+   "path": "tests/test_package_handoff.py"
+  },
+  {
+   "path": "tests/test_package_manifest.py"
+  },
+  {
+   "path": "tests/test_pixel_font.py"
+  },
+  {
+   "path": "tests/test_preflight_private.py"
+  },
+  {
+   "path": "tests/test_public_tree.py"
+  },
+  {
+   "path": "tests/test_roundtable.py"
+  },
+  {
+   "path": "tests/test_source_preview.py"
+  },
+  {
+   "path": "tests/test_storage_batch.py"
+  },
+  {
+   "path": "tests/test_storage_batch_cli.py"
+  },
+  {
+   "path": "tests/test_storage_folders.py"
+  },
+  {
+   "path": "tests/test_storage_move.py"
+  },
+  {
+   "path": "tests/test_storage_review.py"
+  },
+  {
+   "path": "tests/test_team_turn.py"
+  },
+  {
+   "path": "tests/test_team_turn_argv.py"
+  },
+  {
+   "path": "tests/test_temp_cleanup.py"
+  },
+  {
+   "path": "tests/test_toolbox.py"
+  },
+  {
+   "path": "tests/test_type_lint.py"
+  },
+  {
+   "path": "tests/test_ui_discussion_scope.py"
+  },
+  {
+   "path": "tests/test_ui_worker.py"
+  },
+  {
+   "path": "tests/test_webstudio.py"
+  },
+  {
+   "path": "tests/test_work_build.py"
+  },
+  {
+   "path": "toolbox/audit.py"
+  },
+  {
+   "path": "webstudio/site_audit.py"
+  }
+ ]
+}

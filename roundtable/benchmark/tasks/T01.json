@@ -1,0 +1,34 @@
+{
+  "id": "T01",
+  "area": "game-design",
+  "mode": "plan",
+  "title": "A game prototype combat test-lab milestone plan",
+  "brief": "Plan the next two weeks for a game prototype, my Godot 3D winter combat test lab. I want to tighten whip and sword state handling, traversal, and Warden boss damage and AI, with contact and reaction timing that feels fair. Give me ordered milestones, what to test in the test lab at each step, and the biggest risks. Constraint: every milestone must be testable in one working day. Constraint: keep it under 900 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 900 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 900
+      }
+    },
+    {
+      "text": "Must: mention milestone",
+      "check": {
+        "kind": "mustMention",
+        "value": "milestone"
+      }
+    },
+    {
+      "text": "Must: mention Warden",
+      "check": {
+        "kind": "mustMention",
+        "value": "Warden"
+      }
+    }
+  ],
+  "grounding": "docs/MASTER_BRIEF.md (A game prototype: Godot 3D winter combat/test lab); skills/godot-gameplay/SKILL.md (whip/sword states, traversal, Warden damage/AI, contact/reaction timing). Gameplay specifics are thin.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

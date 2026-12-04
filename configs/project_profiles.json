@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "purpose": "Capability and skill preferences for each local project; no automatic enabling or permissions",
+  "profiles": {
+    "game-prototype": {
+      "description": "Godot 3D combat/traversal and technical game systems laboratory",
+      "skills": ["roundtable-facilitator", "godot-gameplay", "godot-visual-review", "game-audio-design", "plan-implement-verify", "review-and-handoff"],
+      "mcp": ["Godot MCP", "Serena", "Context7", "Blender MCP"],
+      "cli": ["godot", "blender", "ffmpeg", "git", "rg"],
+      "review_gate": "Owner gameplay/visual acceptance after runtime scene captures"
+    },
+    "private-project": {
+      "description": "Godot adventure; audio-driven mechanics and art direction",
+      "skills": ["roundtable-facilitator", "godot-gameplay", "godot-visual-review", "game-audio-design", "project-memory"],
+      "mcp": ["Godot MCP", "Blender MCP", "Context7"],
+      "cli": ["godot", "blender", "ffmpeg", "sox"],
+      "review_gate": "Creative owner review for scene atmosphere, game feel and sound restoration"
+    },
+    "publish-mode": {
+      "description": "C++/JUCE voice/audio processing plugin and ML breath-detection experiments",
+      "skills": ["juce-dsp", "audio-ml-lab", "plugin-release", "plan-implement-verify", "review-and-handoff"],
+      "mcp": ["Serena", "Context7"],
+      "cli": ["cmake", "ninja", "clangd", "pluginval", "auval", "python3", "ffmpeg", "sox"],
+      "review_gate": "REAPER VST3 and Logic AU listening and host testing; signing/notarization approval"
+    },
+    "web-studio": {
+      "description": "Publish Mode site, Bearded Beanie portfolio, game showcases",
+      "skills": ["web-discovery", "web-art-direction", "web-implementation", "web-visual-review", "web-accessibility-performance", "web-release", "website-delivery-council"],
+      "mcp": ["Playwright MCP", "Chrome DevTools MCP", "Context7"],
+      "cli": ["node", "npm", "npx", "git", "rg"],
+      "review_gate": "Mobile/desktop browser capture and explicit owner preview before deploy"
+    },
+    "beaniekit": {
+      "description": "macOS SwiftUI app, Roundtable multi-agent orchestration and storage management",
+      "skills": ["macos-swiftui-app", "roundtable-facilitator", "storage-guardian", "agent-tool-security", "project-memory", "local-model-evaluation"],
+      "mcp": ["Xcode MCP bridge", "Context7"],
+      "cli": ["swift", "xcodebuild", "python3", "restic", "rclone", "ollama"],
+      "review_gate": "macOS build + sample-file verification + actual server restore before cleanup permissions"
+    }
+  }
+}

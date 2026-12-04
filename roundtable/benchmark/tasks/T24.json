@@ -1,0 +1,34 @@
+{
+  "id": "T24",
+  "area": "business",
+  "mode": "brainstorm",
+  "title": "Ways to fund and sustain game prototypes",
+  "brief": "Brainstorm 8 ways a solo developer with two Godot game prototypes (a winter combat test lab and an adventure) could earn small, steady income or support without losing development time: ideas such as paid demos, asset packs, devlogs or commissions. Rank them by effort versus likely return and say what to try first. Constraint: do not suggest crowdfunding as the first step. Constraint: under 1,000 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1000 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1000
+      }
+    },
+    {
+      "text": "Must: mention first",
+      "check": {
+        "kind": "mustMention",
+        "value": "first"
+      }
+    },
+    {
+      "text": "Don't: suggest crowdfunding (Kickstarter) as the first step",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "kickstarter"
+      }
+    }
+  ],
+  "grounding": "thin — owner please replace",
+  "draft": true,
+  "pilot": false,
+  "runTwice": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "T23",
+  "area": "business",
+  "mode": "brainstorm",
+  "title": "Small-product ideas from the existing toolkit",
+  "brief": "Brainstorm 10 small, sellable or shareable product ideas that The Bearded Beanie could build from tools it already has: a JUCE audio-processing know-how, Godot game prototypes, and a local-first workflow app. For each: who would pay, a price guess, the smallest version one person could ship in a month, and the biggest reason it might fail. Constraint: no idea may need a server the owner has to run for customers. Constraint: under 1,300 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1300 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1300
+      }
+    },
+    {
+      "text": "Don't: require running a customer-facing server (no subscription server)",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "subscription server"
+      }
+    },
+    {
+      "text": "Must: mention price",
+      "check": {
+        "kind": "mustMention",
+        "value": "price"
+      }
+    }
+  ],
+  "grounding": "docs/MASTER_BRIEF.md (Publish Mode, a game prototype, a private project, BeanieKit). Market data thin.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": true
+}

@@ -1,0 +1,34 @@
+{
+  "id": "T19",
+  "area": "visual-ux",
+  "mode": "brainstorm",
+  "title": "Roundtable session screen: making disagreement legible",
+  "brief": "Brainstorm 8 ways BeanieKit's Roundtable screen could show where the models disagree and what the editor changed, without overwhelming a reader on a laptop. For each, describe the layout in two sentences, the accessibility consideration, and the main risk. Constraint: no design may rely on colour alone to carry meaning. Constraint: under 1,100 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1100 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1100
+      }
+    },
+    {
+      "text": "Must: mention colour",
+      "check": {
+        "kind": "mustMention",
+        "value": "colour"
+      }
+    },
+    {
+      "text": "Must: mention accessib",
+      "check": {
+        "kind": "mustMention",
+        "value": "accessib"
+      }
+    }
+  ],
+  "grounding": "docs/ROUND_TABLE_DESIGN.md; docs/roundtable/PLAN_V3.md; docs/MASTER_BRIEF.md (Roundtable UI).",
+  "draft": true,
+  "pilot": true,
+  "runTwice": false
+}

@@ -1,0 +1,34 @@
+{
+  "id": "T04",
+  "area": "game-design",
+  "mode": "decide",
+  "title": "A game prototype: lock-on targeting vs free aim",
+  "brief": "Decide for a game prototype's 3D winter combat whether to ship lock-on targeting, free aim with aim assist, or both with a toggle. I am one developer, building in Godot, and testing with a small circle of friends. Give a recommendation, the two strongest arguments against it, what evidence would change your mind, and a cheap experiment to run first. Constraint: give one clear recommendation, not a menu. Constraint: stay under 700 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    },
+    {
+      "text": "Must: mention recommend",
+      "check": {
+        "kind": "mustMention",
+        "value": "recommend"
+      }
+    },
+    {
+      "text": "Must: mention experiment",
+      "check": {
+        "kind": "mustMention",
+        "value": "experiment"
+      }
+    }
+  ],
+  "grounding": "docs/MASTER_BRIEF.md; skills/godot-gameplay/SKILL.md. Targeting question itself is invented — thin on repo detail.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": true
+}

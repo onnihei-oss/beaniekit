@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "modes": {
+    "quick": [
+      "game-designer",
+      "godot-architect",
+      "audio-director"
+    ],
+    "deep": [
+      "game-designer",
+      "godot-architect",
+      "audio-director",
+      "visual-director",
+      "producer"
+    ]
+  },
+  "agents": [
+    {
+      "id": "game-designer",
+      "title": "Game Systems Designer",
+      "provider": "claude",
+      "focus": "Original mechanics, meaningful player choices, readable difficulty, onboarding and replayable feel without bloating scope."
+    },
+    {
+      "id": "godot-architect",
+      "title": "Godot Technical Architect",
+      "provider": "codex",
+      "focus": "Godot scene architecture, GDScript, physics, animation state machines, runtime performance and testable systems; no unsupported engine assumptions."
+    },
+    {
+      "id": "audio-director",
+      "title": "Game Audio and Interaction Director",
+      "provider": "claude",
+      "focus": "Sound-driven game feel, audio events, variation, implementation, player feedback and sonic storytelling."
+    },
+    {
+      "id": "visual-director",
+      "title": "Visual Effects and Animation Reviewer",
+      "provider": "codex",
+      "focus": "Shaders, environment style, capture evidence, animation transitions, motion and actual in-engine verification."
+    },
+    {
+      "id": "producer",
+      "title": "Indie Producer",
+      "provider": "claude",
+      "focus": "Time-to-prototype, asset effort, risk, independent development feasibility, content scope and next test."
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "playtest-skeptic",
+      "title": "Player Experience Skeptic",
+      "provider": "codex",
+      "angle": "Challenge readability, player affordances, control feel and missing usability tests."
+    },
+    {
+      "id": "production-critic",
+      "title": "Production and Art Critic",
+      "provider": "claude",
+      "angle": "Expose workload, animation/art/audio asset bottlenecks and generic ideas; propose focused alternatives."
+    }
+  ],
+  "synthesizer": {
+    "provider": "codex"
+  }
+}

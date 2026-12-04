@@ -1,0 +1,34 @@
+{
+  "id": "T21",
+  "area": "business",
+  "mode": "plan",
+  "title": "Launch plan for Publish Mode",
+  "brief": "Plan a first-90-days launch for Publish Mode, a JUCE VST3/AU plugin for breath detection, as a solo creator brand (The Bearded Beanie). Cover who it is for, pricing model options, the product page, a free demo, and what to measure. Budget: under 200 euros. Constraint: no paid advertising. Constraint: name one milestone that can be tested in a day. Constraint: under 1,000 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 1000 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 1000
+      }
+    },
+    {
+      "text": "Don't: propose paid advertising spend",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "paid ads"
+      }
+    },
+    {
+      "text": "Must: mention milestone",
+      "check": {
+        "kind": "mustMention",
+        "value": "milestone"
+      }
+    }
+  ],
+  "grounding": "docs/WEB_STUDIO.md (Publish Mode product/download pages); docs/MASTER_BRIEF.md. Market and pricing facts are thin.",
+  "draft": true,
+  "pilot": true,
+  "runTwice": false
+}

@@ -1,0 +1,48 @@
+{
+  "id": "T15",
+  "area": "research",
+  "mode": "research",
+  "title": "OpenRouter capabilities for a multi-model table",
+  "brief": "Research with cited sources what OpenRouter offers for a tool that sends one brief to several models from different providers: the API shape, how models are listed, how prompt caching works, and how usage and cost are reported. Cite a public URL for each claim, quote the supporting sentence and say what you could not confirm. Constraint: cite at least three public URLs. Constraint: do not cite blogs or forums, official docs only.",
+  "constraints": [
+    {
+      "text": "Must: mention http",
+      "check": {
+        "kind": "mustMention",
+        "value": "http"
+      }
+    },
+    {
+      "text": "Must: mention openrouter.ai",
+      "check": {
+        "kind": "mustMention",
+        "value": "openrouter.ai"
+      }
+    },
+    {
+      "text": "Don't: cite forums or blogs (reddit.com)",
+      "check": {
+        "kind": "mustNotMention",
+        "value": "reddit.com"
+      }
+    }
+  ],
+  "checkable": [
+    {
+      "claim": "OpenRouter offers a unified API for many models, with requests in a chat-completions style.",
+      "url": "https://openrouter.ai/docs/api-reference/overview"
+    },
+    {
+      "claim": "OpenRouter documents a models listing endpoint.",
+      "url": "https://openrouter.ai/docs/api-reference/list-available-models"
+    },
+    {
+      "claim": "OpenRouter documents prompt caching.",
+      "url": "https://openrouter.ai/docs/features/prompt-caching"
+    }
+  ],
+  "grounding": "docs/roundtable/PLAN_V3.md (OpenRouter seats, batch pricing); docs/ROUND_TABLE_DESIGN.md.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

@@ -1,0 +1,48 @@
+{
+  "id": "T16",
+  "area": "research",
+  "mode": "research",
+  "title": "SQLite and Apple sandbox facts for BeanieKit",
+  "brief": "Research with cited sources: (1) what SQLite's WAL mode does for concurrent readers and writers, (2) how a sandboxed macOS app keeps access to a user-chosen folder across launches, and (3) the WCAG 2.2 minimum text contrast ratio for normal text. Cite a public URL per claim, quote the supporting sentence and mark anything unverified. Constraint: cite at least three public URLs. Constraint: under 600 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 600 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 600
+      }
+    },
+    {
+      "text": "Must: mention http",
+      "check": {
+        "kind": "mustMention",
+        "value": "http"
+      }
+    },
+    {
+      "text": "Must: mention 4.5",
+      "check": {
+        "kind": "mustMention",
+        "value": "4.5"
+      }
+    }
+  ],
+  "checkable": [
+    {
+      "claim": "In WAL mode readers do not block writers and a writer does not block readers.",
+      "url": "https://www.sqlite.org/wal.html"
+    },
+    {
+      "claim": "WCAG 2.2 requires a contrast ratio of at least 4.5:1 for normal text (AA).",
+      "url": "https://www.w3.org/TR/WCAG22/#contrast-minimum"
+    },
+    {
+      "claim": "Apple documents configuring the macOS App Sandbox.",
+      "url": "https://developer.apple.com/documentation/xcode/configuring-the-macos-app-sandbox"
+    }
+  ],
+  "grounding": "docs/SYSTEM_ARCHITECTURE.md (SQLite, security-scoped folders); docs/MASTER_BRIEF.md (a11y). Facts are public docs.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

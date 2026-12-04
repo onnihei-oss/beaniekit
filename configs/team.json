@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "modes": {
+    "quick": ["creative-director", "technical-architect", "producer"],
+    "deep": ["creative-director", "technical-architect", "producer", "domain-specialist", "evidence-auditor"]
+  },
+  "agents": [
+    {
+      "id": "creative-director", "title": "Creative Director", "provider": "claude",
+      "focus": "Generate three genuinely different concepts including one unconventional approach; consider game/audio/creative potential."
+    },
+    {
+      "id": "technical-architect", "title": "Technical Architect", "provider": "codex",
+      "focus": "Design implementable technical options, tradeoffs, risk, architecture and testable MVP outcomes."
+    },
+    {
+      "id": "producer", "title": "Producer and Business Strategist", "provider": "claude",
+      "focus": "Evaluate limited available time, effort, scope, ongoing maintenance, likely demand, and monetization assumptions."
+    },
+    {
+      "id": "domain-specialist", "title": "Audio & Game Systems Specialist", "provider": "codex",
+      "focus": "Think deeply about Godot, real-time audio DSP, ML breath processing and creative sound design as applicable."
+    },
+    {
+      "id": "evidence-auditor", "title": "Evidence and Assumptions Auditor", "provider": "claude",
+      "focus": "Identify claims that require external validation. Do not claim to have searched the internet. Propose credible tests and sources."
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "skeptic", "title": "Skeptical Reviewer", "provider": "codex",
+      "angle": "Find counterexamples, weak assumptions, feasibility gaps, conflicting recommendations and specific verification steps."
+    },
+    {
+      "id": "independent-judge", "title": "Independent Challenger", "provider": "claude",
+      "angle": "Challenge consensus, propose overlooked third options, audit alignment with user's limited time and high standards."
+    }
+  ],
+  "synthesizer": {"provider": "codex"}
+}

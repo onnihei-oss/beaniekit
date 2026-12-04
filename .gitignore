@@ -1,0 +1,40 @@
+# Apple / Xcode / Swift
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+# Local secrets and caches
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.p8
+secrets/
+local-config/
+local-data/
+outputs/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+# Personal project/capture/backup data must never be placed in this repo
+captures/
+backups/
+server-mounts/
+.build-xcode/
+
+# Stale local build wrapper (rebuild with scripts/make-dev-app.sh)
+/BeanieKit.app/
+.build-fresh/
+.build-impl/
+.build-ui/
+.claude/worktrees/

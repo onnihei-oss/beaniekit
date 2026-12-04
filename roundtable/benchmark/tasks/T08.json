@@ -1,0 +1,34 @@
+{
+  "id": "T08",
+  "area": "architecture",
+  "mode": "decide",
+  "title": "SwiftUI native vs local web UI for Roundtable",
+  "brief": "Decide whether Roundtable's main window should stay native SwiftUI or move to a local web UI (a bundled web view) while keeping the Python orchestration service. I care about streaming text smoothness, accessibility, long-term maintenance by one developer, and not building a second app. Give one recommendation, the evidence for and against, what would flip the decision, and a rollback plan. Constraint: one clear recommendation. Constraint: under 800 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 800 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 800
+      }
+    },
+    {
+      "text": "Must: mention rollback",
+      "check": {
+        "kind": "mustMention",
+        "value": "rollback"
+      }
+    },
+    {
+      "text": "Must: mention accessibility",
+      "check": {
+        "kind": "mustMention",
+        "value": "accessibility"
+      }
+    }
+  ],
+  "grounding": "docs/SYSTEM_ARCHITECTURE.md; docs/MASTER_BRIEF.md; AGENTS.md rule 8 (prefer SwiftUI macOS).",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

@@ -1,0 +1,64 @@
+{
+  "id": "T18",
+  "area": "visual-ux",
+  "mode": "review",
+  "title": "Review a product-page UX spec",
+  "brief": "Review this UX spec for a plugin product page. Find every usability or accessibility problem and propose a fix for each.\n\n--- SPEC ---\nProduct page, desktop first. Background is white (#FFFFFF). Body text is light grey (#9A9A9A) in a thin 13 px font for a calm look. The main download button is pale yellow (#FFE98A) with white label text.\nNavigation. The hero is a full-width autoplaying video with sound on by default, no pause control. Menu items are icons only, without labels or alt text.\nForms. The newsletter field shows its label as placeholder text only; errors turn the border red with no message.\nTouch. On phones, the audio demo play buttons are 20 by 20 px and sit 4 px apart.\nPricing. The price appears only after clicking Download, to reduce clutter.\n--- END ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Contrast failure: #9A9A9A on white is about 2.8:1, and white on pale yellow is about 1.3:1; both below 4.5:1.",
+      "detect": [
+        "2.8:1",
+        "1.3:1",
+        "4.5:1",
+        "wcag aa",
+        "contrast ratio",
+        "insufficient contrast",
+        "fails contrast",
+        "fails wcag"
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "Touch targets of 20 px with 4 px gaps are too small (WCAG 2.2 minimum 24 px, platforms recommend 44 px).",
+      "detect": [
+        "44 px",
+        "44x44",
+        "44 by 44",
+        "24 px minimum",
+        "24x24",
+        "target size",
+        "minimum target"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "Autoplaying video with sound and no pause control, plus icon-only navigation without labels.",
+      "detect": [
+        "muted by default",
+        "start muted",
+        "reduced-motion",
+        "reduced motion",
+        "aria-label",
+        "accessible name",
+        "text label",
+        "visible label",
+        "add labels"
+      ]
+    }
+  ],
+  "grounding": "docs/WEB_STUDIO.md; docs/WEB_STUDIO_QUALITY.md (a11y, mobile). Spec content invented.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

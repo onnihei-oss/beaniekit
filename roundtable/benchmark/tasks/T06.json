@@ -1,0 +1,68 @@
+{
+  "id": "T06",
+  "area": "architecture",
+  "mode": "review",
+  "title": "Review a session storage design",
+  "brief": "Review this design note for BeanieKit's durable session storage. Find every problem and propose a fix for each.\n\n--- NOTE ---\nSession storage, draft 2. All Roundtable sessions are stored in one SQLite database in the app container. Each session is one row in a sessions table whose transcript column holds the entire event stream as a single JSON text blob, rewritten in full after every streamed token so that a crash never loses more than one token.\nTo keep things simple the database is opened without any journal or transaction use, and the schema has no version number: when the format changes the app will read old rows on a best-effort basis.\nExports. Users can export a session to Markdown. Exports are written next to the original project files so they are easy to find, and an export overwrites any file of the same name there.\nCapacity. We expect about 200 sessions of around 2 MB each, so the whole database will stay below 40 MB and performance will not matter.\nSearch is done by loading every transcript into memory and scanning it with a regular expression.\n--- END NOTE ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Rewriting the whole blob on every token with no transaction/journal is both a write-amplification problem and not crash safe; use append-only events and WAL transactions.",
+      "detect": [
+        "write amplification",
+        "append-only",
+        "append only",
+        "event log",
+        "wal mode",
+        "write-ahead",
+        "write ahead",
+        "not crash-safe",
+        "not crash safe",
+        "per-event row",
+        "one row per event"
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "No schema version or migration path.",
+      "detect": [
+        "user_version",
+        "schema_version",
+        "schema version",
+        "migration",
+        "versioned schema",
+        "version number to the schema"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "Export overwrites files inside project folders: destructive and breaks the repo-protection rule; also 200 x 2 MB is 400 MB, not 40 MB.",
+      "detect": [
+        "400 mb",
+        "0.4 gb",
+        "never overwrite",
+        "not overwrite",
+        "do not overwrite",
+        "don't overwrite",
+        "export folder",
+        "separate export",
+        "outside the project",
+        "unique file name",
+        "unique filename"
+      ]
+    }
+  ],
+  "grounding": "docs/SYSTEM_ARCHITECTURE.md; docs/MASTER_BRIEF.md (SQLite for durable session records); AGENTS.md rule 4/5 (no destructive file operations, protect source repos). Note content is invented.",
+  "draft": true,
+  "pilot": true,
+  "runTwice": false
+}

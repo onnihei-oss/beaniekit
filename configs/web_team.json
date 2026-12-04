@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "modes": {
+    "quick": ["brand-strategist", "web-creative-director", "web-architect"],
+    "deep": ["brand-strategist", "web-creative-director", "web-architect", "accessibility-reviewer", "growth-critic"]
+  },
+  "agents": [
+    {
+      "id": "brand-strategist", "title": "Brand and Content Strategist", "provider": "claude",
+      "focus": "Define audience, message hierarchy, brand tone, trust signals, CTA, real product claims, SEO intent and visitor journey. Avoid generic marketing copy and fabricated metrics."
+    },
+    {
+      "id": "web-creative-director", "title": "Web Creative Director", "provider": "claude",
+      "focus": "Propose three visually distinctive website directions, concrete typography, palette, hierarchy, art direction, motion restraint and mobile behavior. Reject generic SaaS card layouts and filler."
+    },
+    {
+      "id": "web-architect", "title": "Frontend Architect", "provider": "codex",
+      "focus": "Choose the smallest suitable stack, content model, component structure, asset pipeline, accessibility foundations, site testing and deployment/rollback plan. No default Next.js mandate."
+    },
+    {
+      "id": "accessibility-reviewer", "title": "Accessibility and UX Specialist", "provider": "codex",
+      "focus": "Challenge navigation, keyboard access, contrast, responsive hierarchy, reduced-motion expectations, forms, content semantics, localization and real usability. No untested WCAG compliance claims."
+    },
+    {
+      "id": "growth-critic", "title": "Product and Conversion Analyst", "provider": "claude",
+      "focus": "Prioritize legitimate visitor goals: discover the product, understand value, see credible examples, download or contact. Audit analytics privacy, maintenance cost, SEO assumptions and conversion clarity without invented evidence."
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "independent-web-review", "title": "Independent Web Reviewer", "provider": "codex",
+      "angle": "Compare proposals against actual content, usability, implementability, testability, maintenance and visual distinctiveness; call out unsupported claims."
+    },
+    {
+      "id": "anti-template-critic", "title": "Anti-Template Critic", "provider": "claude",
+      "angle": "Identify default AI aesthetics, repetitive blocks, weak typography, generic positioning, missing real product imagery and unnecessary implementation complexity. Propose corrective details."
+    }
+  ],
+  "synthesizer": {"provider": "codex"}
+}

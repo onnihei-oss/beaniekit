@@ -1,0 +1,42 @@
+# SwiftLint for BeanieKit (codebase-health pass 2026-12-01). A small rule set about correctness,
+# size and the cost caps; no style rules, so no reformat churn. Existing violations are recorded in
+# .health/swiftlint-baseline.json and only new ones fail (`scripts/check` runs it with --strict).
+# This file is in .health/protected: change it only with the owner's OK, never to make a check pass.
+included:
+  - Sources
+  - macOS
+  - tests/BeanieKitCoreTests
+excluded:
+  - .build
+  - tests/BeanieKitCoreTests/Fixtures
+only_rules:
+  - force_cast
+  - force_try
+  - cyclomatic_complexity
+  - function_body_length
+  - file_length
+  - weak_delegate
+  - discarded_notification_center_observer
+  - custom_rules
+cyclomatic_complexity:
+  warning: 15
+  error: 25
+  ignores_case_statements: true
+function_body_length:
+  warning: 80
+  error: 150
+file_length:
+  warning: 1000
+  error: 2000
+  ignore_comment_only_lines: true
+custom_rules:
+  network_only_in_providers:
+    name: "Network calls go through the providers"
+    included: "/(Sources|macOS)/.*\\.swift$"
+    excluded: "/Sources/BeanieKitCore/(LocalAI|ModelRegistry|TableMoney|BenchMeasures)\\.swift$"
+    regex: "\\bURL(Session|Request)\\b"
+    match_kinds:
+      - identifier
+      - typeidentifier
+    message: "Do not call URLSession/URLRequest here. Route network and model calls through the existing providers (LocalAI, ModelRegistry, TableMoney, BenchMeasures) so the cost caps and logging apply."
+    severity: error

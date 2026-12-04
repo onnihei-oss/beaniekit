@@ -1,0 +1,34 @@
+{
+  "id": "T20",
+  "area": "visual-ux",
+  "mode": "decide",
+  "title": "Dark-only vs light and dark themes for the app",
+  "brief": "Decide whether BeanieKit's macOS app should ship with a single dark theme or follow the system light and dark appearance. I am a solo developer who works late at night, and I want screenshots to look consistent. Give one recommendation, the cost of the alternative, what would change your mind, and a two-hour test. Constraint: one clear recommendation. Constraint: under 600 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 600 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 600
+      }
+    },
+    {
+      "text": "Must: mention recommend",
+      "check": {
+        "kind": "mustMention",
+        "value": "recommend"
+      }
+    },
+    {
+      "text": "Must: mention contrast",
+      "check": {
+        "kind": "mustMention",
+        "value": "contrast"
+      }
+    }
+  ],
+  "grounding": "thin — owner please replace",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

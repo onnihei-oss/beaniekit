@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "modes": {
+    "quick": [
+      "dsp-engineer",
+      "ml-researcher",
+      "validation-scientist"
+    ],
+    "deep": [
+      "dsp-engineer",
+      "ml-researcher",
+      "validation-scientist",
+      "data-engineer",
+      "plugin-producer"
+    ]
+  },
+  "agents": [
+    {
+      "id": "dsp-engineer",
+      "title": "Real-Time DSP Engineer",
+      "provider": "codex",
+      "focus": "Audio callback safety, denoise/breath suppression, CPU/latency, clicks, room tone, failure modes and regression fixture ideas."
+    },
+    {
+      "id": "ml-researcher",
+      "title": "Speech and ML Researcher",
+      "provider": "claude",
+      "focus": "Synthetic data, model architecture, ground truth, domain shift, false positives and credible alternative detection schemes."
+    },
+    {
+      "id": "validation-scientist",
+      "title": "Audio Validation Scientist",
+      "provider": "codex",
+      "focus": "Objective and listening metrics, recall/precision, boundary accuracy, blind holdouts, cross-dataset evaluation and interpretable failures."
+    },
+    {
+      "id": "data-engineer",
+      "title": "Dataset and Labeling Engineer",
+      "provider": "codex",
+      "focus": "Automated speech generation and alignment pipelines, provenance, splits, synthetic leakage and robust reproducibility."
+    },
+    {
+      "id": "plugin-producer",
+      "title": "Audio Product Producer",
+      "provider": "claude",
+      "focus": "Minimum realistic experiment and owner workload, plugin product quality, user experience, delivery risk and licensing constraints."
+    }
+  ],
+  "reviewers": [
+    {
+      "id": "breath-skeptic",
+      "title": "Breath Detection Skeptic",
+      "provider": "claude",
+      "angle": "Find room-tone artifacts, music/air false positives, synthetic-to-real gap, bad label confidence and overlooked methods."
+    },
+    {
+      "id": "plugin-release-critic",
+      "title": "JUCE Release and QA Critic",
+      "provider": "codex",
+      "angle": "Challenge real-time safety, plugin host stability, benchmarks, test isolation and release implications."
+    }
+  ],
+  "synthesizer": {
+    "provider": "codex"
+  }
+}

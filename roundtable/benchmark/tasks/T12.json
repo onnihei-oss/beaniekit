@@ -1,0 +1,34 @@
+{
+  "id": "T12",
+  "area": "audio-dsp",
+  "mode": "decide",
+  "title": "Breath detection: classic DSP vs small ML model",
+  "brief": "Decide how Publish Mode should detect breaths: classic DSP features (energy, spectral flatness, zero-crossing) with tuned thresholds, or a small neural network run in the plugin. I am a solo developer, the plugin must run in real time at low CPU on an M1, and it must be safe on the audio thread. Give one recommendation, risks, what evidence would change your mind, and the first experiment. Constraint: one clear recommendation. Constraint: under 800 words.",
+  "constraints": [
+    {
+      "text": "Must: stay under 800 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 800
+      }
+    },
+    {
+      "text": "Must: mention real-time",
+      "check": {
+        "kind": "mustMention",
+        "value": "real-time"
+      }
+    },
+    {
+      "text": "Must: mention experiment",
+      "check": {
+        "kind": "mustMention",
+        "value": "experiment"
+      }
+    }
+  ],
+  "grounding": "skills/juce-dsp/SKILL.md; docs/MASTER_BRIEF.md (breath detection). Detector internals thin.",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

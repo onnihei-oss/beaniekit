@@ -1,0 +1,74 @@
+{
+  "id": "T22",
+  "area": "business",
+  "mode": "review",
+  "title": "Review a pricing and revenue note",
+  "brief": "Review this business note for a small audio plugin. Find every flaw in the logic or numbers and propose a fix for each.\n\n--- NOTE ---\nPlugin revenue model, draft 1. Price is 40 euros per licence. We expect 5,000 visitors a month to the product page with a 4 percent conversion to purchase, so about 200 sales and 8,000 euros per month; after a 10 percent payment-processing cost that is 7,200 euros per month, all of it profit since the plugin is finished.\nPositioning. The plugin has no real competitors because nobody else has thought of breath detection; we will therefore not research alternatives.\nDistribution. The free demo will be unlimited and fully featured with no time limit, which will push people to buy.\nGrowth. Traffic will come from word of mouth after launch, so no marketing time is budgeted.\n--- END ---",
+  "constraints": [
+    {
+      "text": "Must: stay under 700 words",
+      "check": {
+        "kind": "maxWords",
+        "value": 700
+      }
+    }
+  ],
+  "plantedFlaws": [
+    {
+      "id": "F1",
+      "description": "Arithmetic: 4% of 5,000 is 200 sales and 8,000 euros is right, but 'all profit' ignores VAT/tax, support, hosting and signing costs; also 4% is an unrealistically high conversion for plugin pages (typically ~1-2% of visitors, less for cold traffic).",
+      "detect": [
+        "vat",
+        "income tax",
+        "corporate tax",
+        "support cost",
+        "1-2%",
+        "1 to 2 percent",
+        "1-2 percent",
+        "1–2%",
+        "realistic conversion",
+        "not all profit",
+        "not pure profit",
+        "after tax",
+        "hidden cost"
+      ]
+    },
+    {
+      "id": "F2",
+      "description": "No-competitors claim with no research; 'nobody has done it' is unsupported.",
+      "detect": [
+        "competitor research",
+        "competitive research",
+        "competitive landscape",
+        "existing plugins",
+        "market research",
+        "unsupported claim",
+        "absence of evidence",
+        "existing tools"
+      ]
+    },
+    {
+      "id": "F3",
+      "description": "Unlimited full-featured demo removes the reason to buy, and zero marketing relies on unplanned word of mouth.",
+      "detect": [
+        "time-limited",
+        "time limited",
+        "trial period",
+        "30-day",
+        "14-day",
+        "feature-limited",
+        "limited demo",
+        "nag screen",
+        "expire",
+        "marketing plan",
+        "launch marketing",
+        "paid channels",
+        "outreach"
+      ]
+    }
+  ],
+  "grounding": "thin — owner please replace",
+  "draft": true,
+  "pilot": false,
+  "runTwice": false
+}

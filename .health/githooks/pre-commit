@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# Pre-commit gate (codebase-health pass 2026-12-01). Enabled with:
+#   git config core.hooksPath .health/githooks      (undo: git config --unset core.hooksPath)
+# The same gate for every agent and for the owner: Claude Code, Codex, BeanieKit Work sessions.
+# Do not skip it with --no-verify or -n; fix what it reports.
+set -u
+root="$(git rev-parse --show-toplevel)" || exit 1
+cd "$root" || exit 1
+# Chain a hook that lives in .git/hooks (core.hooksPath would otherwise hide it).
+# Not `git rev-parse --git-path hooks`: that follows core.hooksPath and would call this script again.
+legacy="$(cd "$(git rev-parse --git-common-dir)" && pwd)/hooks/pre-commit"
+self="$(cd "$(dirname "$0")" && pwd)/$(basename "$0")"
+if [ -x "$legacy" ] && [ "$legacy" != "$self" ]; then "$legacy" "$@" || exit $?; fi
+if [ -x scripts/check ]; then
+  scripts/check --staged || { echo "pre-commit: scripts/check --staged failed. Commit blocked; fix the cause." >&2; exit 1; }
+else
+  swift build >/dev/null 2>&1 || { echo "pre-commit: swift build failed. Commit blocked." >&2; exit 1; }
+fi
+exit 0

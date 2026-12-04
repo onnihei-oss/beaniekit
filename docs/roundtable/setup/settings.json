@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift build)",
+      "Bash(swift build *)",
+      "Bash(swift test)",
+      "Bash(swift test *)",
+      "Bash(python3 -m unittest *)",
+      "Bash(bash scripts/verify.sh)",
+      "Bash(git status)",
+      "Bash(git diff *)",
+      "Bash(git log *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git switch roundtable-v2)",
+      "Bash(git switch -c roundtable-v2)",
+      "Bash(ollama list)",
+      "Bash(ollama ps)",
+      "Bash(codex exec --sandbox read-only *)",
+      "Bash(bash scripts/build-mac.sh *)",
+      "Bash(bash scripts/make-dev-app.sh)",
+      "Bash(bash scripts/test-native-ui.sh)",
+      "Bash(bash scripts/test-native-ui.sh *)"
+    ],
+    "deny": [
+      "Bash(git push *)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean *)",
+      "Bash(git switch main)",
+      "Bash(git checkout main)",
+      "Bash(git merge *)",
+      "Bash(sudo *)",
+      "Bash(brew *)",
+      "Bash(ollama pull *)",
+      "Bash(ollama rm *)",
+      "Bash(security find-generic-password *)",
+      "Read(~/.ssh/**)",
+      "Read(~/.codex/auth.json)",
+      "Read(~/.claude/.credentials.json)",
+      "Edit(~/.claude/**)",
+      "Edit(~/.codex/**)"
+    ]
+  }
+}

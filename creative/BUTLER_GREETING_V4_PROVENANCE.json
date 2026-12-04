@@ -1,0 +1,56 @@
+{
+  "date": "2026-10-25",
+  "method": "Built-in image_gen tool; no CLI/API-key fallback",
+  "builtInEdits": 3,
+  "editTargets": [
+    "ButlerWave-v2.png",
+    "ButlerWave-candidate.png"
+  ],
+  "supportingReference": "ButlerThinking-v2.png",
+  "transparentBackground": true,
+  "firstPrompt": "Use case: precise-object-edit. Asset: production animation sprite sheet for BeanieKit's pixel-art robot Butler. Edit target is image 1; image 2 is a supporting reference for the exact resting character. Repair image 1 into ONE strict regular 4-column by 3-row grid of TWELVE equal square cells (canvas ratio 4:3, ideally 1448x1086, each cell 362 square). Preserve transparent background. This is a mechanical animation sheet, not a collage. Exactly one complete chest-up robot in every cell, same camera, same scale, identical fixed head/beanie/glasses/beard/torso/shoulders in ALL TWELVE CELLS. Head and torso must be copied identically between cells with identical pixel coordinates; do not redraw or morph the character. Only move the robot's own SCREEN-LEFT articulated forearm, wrist and hand for one friendly wave. Keep the brass-bearded friendly robot identity, navy knit beanie, square black glasses/cyan eyes, ivory mechanical arms with gold joints/cyan elbow, navy waistcoat, teal tie. The hand must be a small ivory mechanical hand with coherent fingers/thumb, physically attached to matching gold wrist and ivory forearm, connected through elbow to its own shoulder in every cell. Do not move the head with the hand. Numbering is implicit only; NO text, labels, numbers, gutters, grid lines, background, extra characters or motion blur. Sequence in row-major order: 1 canonical rest with arm lowered as reference image2 first cell; 2 forearm gently lifting near waist; 3 elbow bent halfway and palm turning outward near beard; 4 hand just below ear; 5 fully raised open palm upright beside screen-left ear; 6 same arm with wrist tilting the palm slightly outward; 7 wrist centered upright; 8 wrist tilting inward slightly; 9 wrist centered with fingers naturally relaxed; 10 arm lowering below ear; 11 forearm lowering near chest; 12 exactly same rest as cell1. Pixel-art contours crisp and deliberate. Preserve complete silhouette in each cell with comfortable transparent margin. All cells exactly same dimensions and alignment. Never stretch or rescale a row or change cell count. Crucial quality target: consistent identity and body silhouette, believable attached mechanical hand, smooth successive arm positions, no face/beanie/torso jitter.",
+  "repairPrompt": "Use case: precise-object-edit. Edit target image1 is a regular 4-column x3-row transparent pixel-art robot wave sheet,1448x1086 total,362x362 cells. Image2 is supporting identity/rest reference, its first cell is canonical. Targeted repair ONLY: restore the complete bottom contour of the screen-left forearm in cells2,3,4,11 (1-based) where it was cropped at the bottom cell edge. Every complete character including its lowest elbow/forearm must now fit inside its own square with AT LEAST12 transparent pixels of margin on all four edges, no pixels touching a cell boundary. Preserve the existing regular grid,12 equal square cells and wave sequence exactly. To fit, uniformly make ALL12 entire characters the SAME slightly smaller scale, with the SAME head/torso anchor in every cell; do not scale individual cells or body parts differently. Restore missing forearm outline rather than just shrinking an already cut-off arm. Keep arm joints/hand attached with full curved black/gold outline around the low elbow. Keep all existing finger/wrist wave poses and front-facing identity. The beanie/head/beard/glasses/vest/teal tie/stationary SCREEN-RIGHT shoulder and arm must remain visually identical across all12 frames, no frame-specific morphing. Copy those fixed parts rather than redraw them differently. Match the narrow stationary right shoulder/arm in reference image2 first cell. Preserve crisp pixel-art detail, dark navy beanie/vest, brass beard, ivory mechanical arm, cyan accents and transparent background. No text, numbers, labels, grid lines, new props, blur or extra characters. Exactly4columns3rows, each character fully contained with clear transparent gutter from every neighbouring cell. The purpose is an animation sheet whose uncropped limb silhouettes and fixed body do not pop between frames.",
+  "selectedAsset": "macOS/BeanieKit/Resources/ButlerGreeting-v4.png",
+  "selectedSHA256": "1d3646f0a9186f85ee3cbe626805f243243cd279f62feef5b9e1ae1e48838002",
+  "canvas": [
+    1448,
+    1086
+  ],
+  "cellPixels": 362,
+  "acceptedCellsZeroBased": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "excludedCellsZeroBased": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    9,
+    10,
+    11
+  ],
+  "selection": "Only the four uncropped middle-row complete-character poses are exposed; existing Wave-v2 entry/return and Thinking-v2 rest retained.",
+  "firstCandidateLimitation": "Cells1,2,3,10 touch the lower cell edge and are not accepted for use.",
+  "repairedCandidateSHA256": "0076718fdca2f1e4d52594ad32ca4d45449bce37bebf64f95f25995ebda85333",
+  "repairedCandidateAdopted": false,
+  "rejection": "Repair removed clipping but changed head/torso proportions and row anchors; no repaired pixels are used.",
+  "artworkRasterPostprocessing": false,
+  "registration": "One full-sprite affine transform for all four accepted poses; scale84.5/86.5, offset(2.3988,1.6633) in362px coordinates. Native slicing/rendering only, no raster edits.",
+  "historicalArtworkRetained": [
+    "ButlerPortrait-v1.png",
+    "ButlerThinking-v2.png",
+    "ButlerWave-v2.png",
+    "ButlerGreeting-v3.png"
+  ],
+  "rendererContracts": "Exact version1 legacy,version2 original animation,version3 includes extra Greeting-v4 asset and fixed compiler flag; saved approvals never restored.",
+  "ownerVisualAcceptance": false,
+  "cleanupPrompt": "Use case: precise-object-edit. Edit target is the attached 1448x1086 transparent 4-column by 3-row pixel-art Butler animation sheet. Make ONE tiny cleanup only: remove the stray detached black horizontal dashes at the very top edge of the MIDDLE ROW, above and slightly left of the beanie in cells 6,7,8 (one-based). In local 362-square cell coordinates these marks are x55..93,y0..2. They are debris from the row above, not part of the hat; replace only those isolated dashes with full transparency. Preserve the actual beanie beginning around y3 and every character pixel, pose, identity, grid, alignment, dimensions, colours and alpha everywhere else. Do not redraw, rescale, move, improve, simplify or regenerate the robot. No extra changes to hands, faces, arms, contours or bottom row. Keep exactly the same 4x3 grid and transparent background. This is production animation cleanup, not a new illustration.",
+  "cleanupCandidateSHA256": "08228e4143974c35a5c2ba5d1e837bfa82a1d57825389f32daf92569eec697df",
+  "cleanupCandidateAdopted": false,
+  "cleanupRejection": "Targeted edit retained the detached top-edge marks and changed character pixels; rejected. Selected first candidate is unchanged.",
+  "nativeAtlasSlicing": "Select cells4\u20137, exclude top3px atlas gutter containing spillover from preceding row; reinsert3px transparent layout space before full-sprite registration. Exact remaining source-cell pixels are preserved; original PNG unchanged. No body-part masks, detached limb composition or raster-file editing."
+}

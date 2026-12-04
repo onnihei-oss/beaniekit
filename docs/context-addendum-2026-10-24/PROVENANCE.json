@@ -1,0 +1,59 @@
+{
+  "received": {
+    "source": "BeanieKit-Context-Addendum-2026-10-24-v1.0.zip",
+    "sha256": "8710948d149be4fa92d013fc313627a42c62481e66a61d118a536095c53095a7",
+    "crc_and_declared_hashes_match": true,
+    "files": 40
+  },
+  "selected_unchanged_references": [
+    {
+      "path": "00_HANDOFF_BRIEF.md",
+      "sha256": "bf9c3587b894b7a5078a333aa25e0c78adebe591df63c92882514774cb261a1b"
+    },
+    {
+      "path": "prompts/CONTINUE_EXISTING_WORK.md",
+      "sha256": "59772e3211c37c714a32f28de6a8751ee72326ae13253ec7f3f615af1264249f"
+    },
+    {
+      "path": "docs/01_REVIEW_AND_RESOLVED_ISSUES.md",
+      "sha256": "47c5eec0b429ab0cec472e268f20e78160ad1f321c350cc40a5abc969ec53cb5"
+    },
+    {
+      "path": "docs/04_BUTLER_AND_APP_HELP.md",
+      "sha256": "49321f8ed4b68230585e0bca6d747b6d3ed470332860d89b2b37401323613c8f"
+    },
+    {
+      "path": "docs/05_AUTOMATION_MEMORY_AND_RESOURCES.md",
+      "sha256": "6f1cc5f20b3ffdb470b5a79ccee91810e05b497732eafbfb8dd5426aedad3acb"
+    },
+    {
+      "path": "docs/06_STORAGE_GUARDIAN.md",
+      "sha256": "34c5f3a6f68743e57101937ca24076de7f5dfcf2fef8acf6a9568c4ac02ac47f"
+    },
+    {
+      "path": "docs/07_WORKSHOP_AND_RECOVERY.md",
+      "sha256": "69f0c4fada749073f263fdfb4fab076db1dfde86c8cd0f91473fff9caebd7ede"
+    },
+    {
+      "path": "docs/08_RETRO_VISUAL_SYSTEM.md",
+      "sha256": "33ccaa7079790f9dc265beffe9cd1356a23b4a9c52c8c5525e3abbd544208ea6"
+    },
+    {
+      "path": "docs/10_DELIVERY_AND_INTEGRATION.md",
+      "sha256": "848500f347a9688b7fca52331570acc1b0a23772b48bbbfb701ec6e26e3ef74e"
+    },
+    {
+      "path": "docs/11_ACCEPTANCE_AND_EVALUATION.md",
+      "sha256": "f113c3adc55d64e8118cd96cac3006793d284602c7e9ae0d2daf5619a306f31d"
+    },
+    {
+      "path": "tests/acceptance_catalog.json",
+      "sha256": "6098872c04e937b809f8e436677674b93e932de644d1fcd62815ac38ad58fd61"
+    },
+    {
+      "path": "tests/butler_eval_cases.json",
+      "sha256": "47812bfbc8a47b4ce6255b5ef68ac5c356c89b99dd0d043dd41663b1f43fe0bb"
+    }
+  ],
+  "status": "Specifications, not proof of app behavior; illustrative fixtures are never imported into app state"
+}

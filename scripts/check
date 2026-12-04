@@ -1,0 +1,120 @@
+#!/usr/bin/env bash
+# scripts/check: the one check command for BeanieKit (codebase-health pass 2026-12-01).
+#   --file PATH   SwiftLint one Swift file (the codebase-health post-edit hook)
+#   --staged      swift build + SwiftLint on the staged Swift files (pre-commit gate, well under 60 s)
+#   --fast        swift build + SwiftLint on changed Swift files + BeanieKitCore tests + Python tests,
+#                 without the slow suites listed below (Stop hook; about 90 s)
+#   --full        --fast's build and lint, then scripts/verify.sh (all Python tests), the full swift
+#                 test, and two reports that never fail the run: Periphery dead code, lizard complexity
+# SwiftLint runs against .health/swiftlint-baseline.json, so only new violations fail.
+# This file is in .health/protected: never edit it (or .swiftlint.yml, or the baseline) to make a
+# check pass. Fix the code, or tell the owner why the rule is wrong.
+set -uo pipefail
+cd "$(git rev-parse --show-toplevel)" || exit 2
+BASE="${HEALTH_BASE:-bk2/workbench}"
+# Slow suites run only in --full (timed 2026-12-01: these take 52 s of 99 s Swift and 158 s of 178 s Python).
+SLOW_SWIFT=(GuardianRestoreTests TableControllerTests MultiFileWorkTests WorkMutationTests)
+SLOW_PY=(test_storage_batch_cli.py test_temp_cleanup.py test_native_ui_harness.py test_package_handoff.py)
+fail=0
+say() { printf '\n== %s\n' "$*"; }
+# Xcode's git exports SDKROOT, CPATH and LIBRARY_PATH to hooks; SwiftPM then sees other flags and
+# rebuilds everything (30 s) on every commit and again on the next plain build. Drop them for swift.
+swiftx() { env -u SDKROOT -u CPATH -u LIBRARY_PATH swift "$@"; }
+BASELINE=()
+[ -f .health/swiftlint-baseline.json ] && BASELINE=(--baseline .health/swiftlint-baseline.json)
+
+# Swift files SwiftLint covers (.swiftlint.yml: Sources, macOS, tests/BeanieKitCoreTests).
+lintable() {
+  while IFS= read -r f; do
+    case "$f" in
+      tests/BeanieKitCoreTests/Fixtures/*) ;;
+      Sources/*.swift|macOS/*.swift|tests/BeanieKitCoreTests/*.swift) [ -f "$f" ] && printf '%s\n' "$f" ;;
+    esac
+  done
+}
+changed_swift() {
+  local base
+  base="$(git merge-base "$BASE" HEAD 2>/dev/null || echo HEAD)"
+  { git diff --name-only --diff-filter=ACMR "$base"; git ls-files --others --exclude-standard; } | sort -u | lintable
+}
+staged_swift() { git diff --cached --name-only --diff-filter=ACMR | lintable; }
+
+lint() {
+  if [ $# -eq 0 ]; then echo "no changed Swift files to lint"; return 0; fi
+  if ! command -v swiftlint >/dev/null 2>&1; then echo "swiftlint not installed: lint SKIPPED"; return 0; fi
+  if ! swiftlint lint --quiet --strict ${BASELINE[@]+"${BASELINE[@]}"} "$@"; then
+    echo "Fix the violations above in the code. Do not edit .swiftlint.yml or the baseline to pass."
+    fail=1
+  fi
+}
+lint_list() {  # lint the files printed by "$@"
+  local files=() f
+  while IFS= read -r f; do files+=("$f"); done < <("$@")
+  lint ${files[@]+"${files[@]}"}
+}
+build() {
+  say "swift build"
+  local out
+  if out="$(swiftx build 2>&1)"; then
+    printf '%s\n' "$out" | tail -n 1
+  else
+    printf '%s\n' "$out" | grep -E 'error:|warning: unre' | head -n 30
+    printf '%s\n' "$out" | tail -n 5
+    fail=1
+  fi
+}
+python_tests() {  # all Python tests except SLOW_PY ("$1" = fast) or all of them
+  PYTHONDONTWRITEBYTECODE=1 python3 -B - "$1" "${SLOW_PY[@]}" <<'PY'
+import os, sys, unittest
+mode, slow = sys.argv[1], set(sys.argv[2:])
+sys.path.insert(0, "tests")
+suite = unittest.TestSuite()
+for name in sorted(os.listdir("tests")):
+    if name.startswith("test") and name.endswith(".py") and not (mode == "fast" and name in slow):
+        suite.addTests(unittest.defaultTestLoader.discover("tests", pattern=name))
+result = unittest.TextTestRunner(verbosity=1).run(suite)
+sys.exit(0 if result.wasSuccessful() else 1)
+PY
+}
+
+case "${1:---fast}" in
+  --file)
+    [ $# -ge 2 ] || { echo "usage: scripts/check --file PATH" >&2; exit 2; }
+    lint_list lintable < <(printf '%s\n' "${2#"$PWD"/}") ;;
+  --staged)
+    build
+    say "SwiftLint (staged Swift files)"
+    lint_list staged_swift ;;
+  --fast)
+    build
+    say "SwiftLint (Swift files changed since $BASE)"
+    lint_list changed_swift
+    say "BeanieKitCore tests (fast; skipped here: ${SLOW_SWIFT[*]})"
+    skips=(); for s in "${SLOW_SWIFT[@]}"; do skips+=(--skip "$s"); done
+    swiftx test "${skips[@]}" 2>&1 | grep -E 'error|failed|Executed .* tests' | tail -n 30
+    [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1
+    say "Python tests (fast; skipped here: ${SLOW_PY[*]})"
+    python_tests fast 2>&1 | tail -n 15
+    [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1 ;;
+  --full)
+    build
+    say "SwiftLint (Swift files changed since $BASE)"
+    lint_list changed_swift
+    say "scripts/verify.sh (preflight, manifest, all Python tests, shell syntax, Swift parse)"
+    bash scripts/verify.sh 2>&1 | tail -n 20
+    [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1
+    say "BeanieKitCore tests (all)"
+    swiftx test 2>&1 | grep -E 'error|failed|Executed .* tests' | tail -n 30
+    [ "${PIPESTATUS[0]}" -eq 0 ] || fail=1
+    say "Dead code (Periphery, report only)"
+    if command -v periphery >/dev/null 2>&1; then
+      periphery scan --quiet --skip-build --index-store-path .build/debug/index/store 2>&1 | tail -n 30 || true
+    else echo "periphery not installed: SKIPPED"; fi
+    say "Complexity (lizard, report only: functions over CCN 15 or 80 lines)"
+    if command -v lizard >/dev/null 2>&1; then
+      lizard -l swift -C 15 -T length=80 -w Sources macOS 2>/dev/null | tail -n 25 || true
+    else echo "lizard not installed: SKIPPED"; fi ;;
+  *) echo "usage: scripts/check [--file PATH | --staged | --fast | --full]" >&2; exit 2 ;;
+esac
+say "$([ $fail -eq 0 ] && echo PASS || echo FAIL)"
+exit $fail
